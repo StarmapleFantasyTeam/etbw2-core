@@ -1,0 +1,38 @@
+{
+  "music.boss_fight.final_boss": {
+    "sounds": [{ "name": "etbw2:music/boss_fight/shadow_deamon_fight", "stream": true }]
+  },
+  "ritual.charge": {
+    "sounds": [{ "name": "etbw2:ritual/charge", "stream": false }]
+  },
+  "ritual.explosion": {
+    "sounds": [{ "name": "etbw2:ritual/explosion", "stream": false }]
+  },
+  "entity.troll.idle": {
+    "sounds": [{ "name": "etbw2:entity/troll/idle", "stream": false }]
+  },
+  "entity.troll.hurt": {
+    "sounds": [{ "name": "etbw2:entity/troll/hurt", "stream": false }]
+  },
+  "entity.troll.death": {
+    "sounds": [{ "name": "etbw2:entity/troll/death", "stream": false }]
+  },
+  "entity.troll.stage_two": {
+    "sounds": [{ "name": "etbw2:entity/troll/stage_two", "stream": false }]
+  },
+  "entity.troll.rotten_stomp": {
+    "sounds": [{ "name": "etbw2:entity/troll/rotten_stomp", "stream": false }]
+  },
+  "entity.troll.gloom_cage": {
+    "sounds": [{ "name": "etbw2:entity/troll/gloom_cage", "stream": false }]
+  },
+  "entity.troll.doom_sprint": {
+    "sounds": [{ "name": "etbw2:entity/troll/doom_sprint", "stream": false }]
+  },
+  "entity.troll.shadow_summon": {
+    "sounds": [{ "name": "etbw2:entity/troll/shadow_summon", "stream": false }]
+  },
+  "entity.troll.gloom_beam": {
+    "sounds": [{ "name": "etbw2:entity/troll/gloom_beam", "stream": false }]
+  }
+}

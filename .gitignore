@@ -1,0 +1,39 @@
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.project
+.classpath
+.settings/
+
+# Compiled output
+bin/
+out/
+*.class
+
+# Logs
+*.log
+build_log.txt
+build_out.txt
+build_output.txt
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local libs (custom jars)
+libs/
+
+# Minecraft runtime
+run/
+runs/
+
+# IntelliJ
+*.minescape/

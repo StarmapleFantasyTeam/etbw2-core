@@ -1,0 +1,1 @@
+{"variants":{"facing=north":{"model":"etbw2:block/shadow_container"},"facing=east":{"model":"etbw2:block/shadow_container","y":90},"facing=south":{"model":"etbw2:block/shadow_container","y":180},"facing=west":{"model":"etbw2:block/shadow_container","y":270}}}

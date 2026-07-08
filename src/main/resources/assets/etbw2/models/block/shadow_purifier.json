@@ -1,0 +1,4 @@
+{
+  "parent": "block/cube_all",
+  "textures": { "all": "etbw2:block/shadow_purifier" }
+}

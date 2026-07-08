@@ -1,0 +1,1 @@
+{"parent":"block/cube","textures":{"down":"etbw2:block/shadow_container_top","up":"etbw2:block/shadow_container_top","north":"etbw2:block/shadow_container_side","south":"etbw2:block/shadow_container_side","east":"etbw2:block/shadow_container_side_charged","west":"etbw2:block/shadow_container_side_charged","particle":"etbw2:block/shadow_container_side"}}
