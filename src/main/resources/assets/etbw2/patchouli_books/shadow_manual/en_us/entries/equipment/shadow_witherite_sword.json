@@ -1,0 +1,16 @@
+{
+  "name": "Shadow Witherite Sword",
+  "icon": "minecraft:netherite_sword",
+  "category": "etbw2:equipment",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Mandatory for parrying Abyssal Orbs; hitting any mob heals and mends it under a full armor set."
+    },
+    {
+      "type": "spotlight",
+      "item": "etbw2:shadow_witherite_sword",
+      "title": true
+    }
+  ]
+}

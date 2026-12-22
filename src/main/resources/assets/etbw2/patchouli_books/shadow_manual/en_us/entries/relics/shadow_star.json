@@ -1,0 +1,16 @@
+{
+  "name": "Shadow Star",
+  "icon": "minecraft:nether_star",
+  "category": "etbw2:relics",
+  "pages": [
+    {
+      "type": "text",
+      "text": "The heart of the Abyssal Shadow Troll — shadow's anchor within it, and the ritual's energy nexus."
+    },
+    {
+      "type": "spotlight",
+      "item": "etbw2:shadow_star",
+      "title": true
+    }
+  ]
+}

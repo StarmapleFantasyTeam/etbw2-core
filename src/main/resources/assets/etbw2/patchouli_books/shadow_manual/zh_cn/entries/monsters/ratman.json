@@ -1,0 +1,17 @@
+{
+  "name": "鼠人",
+  "icon": "minecraft:rabbit_hide",
+  "category": "etbw2:monsters",
+  "pages": [
+    {
+      "type": "text",
+      "text": "骑士任务（Knight Quest）的怪物。22点血，攻击3~5。\n一定血量以下会发射剧毒箭矢或释放烟雾弹隐藏自己。独有掉落：鼠人之眼，可合成装备。"
+    },
+    {
+      "type": "text",
+      "title": "鼠人",
+      "text": "3D 模型预览需安装对应 BOSS 模组后才会显示。",
+      "entity": "knightquest:ratman"
+    }
+  ]
+}

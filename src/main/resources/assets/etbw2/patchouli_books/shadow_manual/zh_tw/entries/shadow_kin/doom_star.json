@@ -1,0 +1,17 @@
+{
+  "name": "厄星（Doom Star）",
+  "icon": "minecraft:nether_star",
+  "category": "etbw2:shadow_kin",
+  "pages": [
+    {
+      "type": "text",
+      "text": "來源暗影之地4，實體 shadowlands:doom_star。暗影的「災厄面」具象化，非生命體。\n擊殺後掉落淵影之星（暗影之星），是召喚淵影·黯噬巨魔的關鍵道具之一——它把暗影的「災厄」凝成了可被握在手中的星核。"
+    },
+    {
+      "type": "text",
+      "title": "厄星（Doom Star）",
+      "text": "3D 模型預覽需安裝對應 BOSS 模組後才會顯示。",
+      "entity": "shadowlands:doom_star"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Netherite Monstrosity - Story",
+  "icon": "minecraft:netherite_scrap",
+  "category": "etbw2:main_bosses",
+  "advancement": "etbw2:kill/netherite_monstrosity",
+  "pages": [
+    {
+      "type": "text",
+      "text": "A runaway construct from the re-ignited Soul Forge, now a destroyer instead of a maker."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "蜂后",
+  "icon": "minecraft:honeycomb",
+  "category": "etbw2:main_bosses",
+  "pages": [
+    {
+      "type": "text",
+      "text": "暗影森林的BOSS。其身世故事已收录至《蜂后·故事档案》——击败后解锁查阅。\n\n本页保留战斗机制与掉落信息。"
+    },
+    {
+      "type": "text",
+      "text": "机制：100血，近战施加15秒反胃+中毒Ⅰ，生成大范围药水云施加7秒中毒Ⅱ；身边无蜜蜂时召唤3只蜜蜂；掉蜜蜂触角（装备后永不激怒蜜蜂）。"
+    },
+    {
+      "type": "text",
+      "title": "蜂后",
+      "text": "3D 模型预览需安装对应 BOSS 模组后才会显示。",
+      "entity": "queen_bee:queen_bee"
+    }
+  ]
+}

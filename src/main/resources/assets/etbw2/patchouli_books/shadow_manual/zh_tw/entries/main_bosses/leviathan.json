@@ -1,0 +1,17 @@
+{
+  "name": "利維坦",
+  "icon": "minecraft:heart_of_the_sea",
+  "category": "etbw2:main_bosses",
+  "pages": [
+    {
+      "type": "text",
+      "text": "挑戰順序第四位BOSS，來源災變（Cataclysm），盤踞深淵的變異巨獸。其身世故事已收錄至《利維坦·故事檔案》——擊敗後解鎖查閱。\n\n本頁保留戰鬥機制與外觀資訊。"
+    },
+    {
+      "type": "text",
+      "title": "利維坦",
+      "text": "3D 模型預覽需安裝對應 BOSS 模組後才會顯示。",
+      "entity": "cataclysm:leviathan"
+    }
+  ]
+}

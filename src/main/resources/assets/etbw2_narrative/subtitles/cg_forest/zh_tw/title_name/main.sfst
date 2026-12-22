@@ -1,0 +1,7 @@
+# cg_forest / zh_tw / title_name / main.sfst — 2.2.6 全量 SFST 转换（1:1 格式等价）
+# 每块第一行 = 字幕样式名（SFST typeOverride），第二行 = 时间轴，其后为台词正文
+# 与同名 .srt 的台词 / 时间轴完全一致；由 build_sfst_all.py 生成，请勿手工编辑
+etbw2_narrative_title_name
+00:00:00,000 --> 00:00:03,000
+黑暗再次降臨
+

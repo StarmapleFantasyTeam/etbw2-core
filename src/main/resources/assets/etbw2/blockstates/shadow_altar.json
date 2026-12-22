@@ -1,9 +1,15 @@
 {
   "variants": {
-    "charging=false": {
+    "activated=false,charging=false": {
       "model": "etbw2:block/shadow_altar"
     },
-    "charging=true": {
+    "activated=false,charging=true": {
+      "model": "etbw2:block/shadow_altar_charged"
+    },
+    "activated=true,charging=false": {
+      "model": "etbw2:block/shadow_altar_charged"
+    },
+    "activated=true,charging=true": {
       "model": "etbw2:block/shadow_altar_charged"
     }
   }

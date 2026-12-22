@@ -1,0 +1,12 @@
+{
+  "name": "Maledictus - Story",
+  "icon": "minecraft:iron_sword",
+  "category": "etbw2:main_bosses",
+  "advancement": "etbw2:kill/maledictus",
+  "pages": [
+    {
+      "type": "text",
+      "text": "A frozen specter-general, the cold mirror of Ignis; keeper of the lost scroll 'The Gloomrot Corruption'."
+    }
+  ]
+}

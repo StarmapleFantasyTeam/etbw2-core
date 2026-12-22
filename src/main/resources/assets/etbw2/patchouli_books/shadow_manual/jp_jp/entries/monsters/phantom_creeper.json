@@ -1,0 +1,17 @@
+{
+  "name": "Phantom Creeper",
+  "icon": "minecraft:phantom_membrane",
+  "category": "etbw2:monsters",
+  "pages": [
+    {
+      "type": "text",
+      "text": "A creeper-shaped projection of shadow that splits on hit, spawning more phantoms to hunt you."
+    },
+    {
+      "type": "text",
+      "title": "Phantom Creeper",
+      "text": "3D モデルプレビューは対応する BOSS MOD の導入後に表示されます。",
+      "entity": "born_in_chaos:phantom_creeper"
+    }
+  ]
+}

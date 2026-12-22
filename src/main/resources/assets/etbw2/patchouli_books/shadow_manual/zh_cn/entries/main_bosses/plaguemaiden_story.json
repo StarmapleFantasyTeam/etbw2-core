@@ -1,0 +1,12 @@
+{
+  "name": "瘟疫少女·故事档案",
+  "icon": "minecraft:fermented_spider_eye",
+  "category": "etbw2:main_bosses",
+  "advancement": "etbw2:kill/plaguemaiden",
+  "pages": [
+    {
+      "type": "text",
+      "text": "挑战顺序第二位，来源暗影之地（Shadowlands），实体 shadowlands:plaguemaiden。信仰崩塌的治愈者，从「治愈万物」走向「让一切归于寂静」。\n黑化性质：技能即崩塌的治愈术——恢复变成汲取，净化变成失明与虚弱，安眠变成剧毒。她没有发明新东西，只是把同一套术式全部反了过来。\n死亡台词揭示自我认知：「我以为我在拯救……原来我只是……被遗弃的棋子……」"
+    }
+  ]
+}

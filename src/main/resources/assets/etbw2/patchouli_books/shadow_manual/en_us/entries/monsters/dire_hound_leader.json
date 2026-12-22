@@ -1,0 +1,17 @@
+{
+  "name": "Dire Hound Leader",
+  "icon": "minecraft:bone",
+  "category": "etbw2:monsters",
+  "pages": [
+    {
+      "type": "text",
+      "text": "The pack leader of Born in Chaos's dire hounds."
+    },
+    {
+      "type": "text",
+      "title": "Dire Hound Leader",
+      "text": "3D model preview requires the corresponding boss mod to be installed.",
+      "entity": "born_in_chaos_v1:dire_hound_leader"
+    }
+  ]
+}

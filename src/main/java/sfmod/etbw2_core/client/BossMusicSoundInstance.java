@@ -1,122 +1,70 @@
 package sfmod.etbw2_core.client;
 
-import net.minecraft.client.Minecraft;
-import net.minecraft.client.resources.sounds.AbstractSoundInstance;
+import net.minecraft.client.resources.sounds.AbstractTickableSoundInstance;
 import net.minecraft.client.resources.sounds.SoundInstance;
-import net.minecraft.client.resources.sounds.TickableSoundInstance;
 import net.minecraft.sounds.SoundSource;
+import net.minecraft.util.RandomSource;
 import sfmod.etbw2_core.init.ModSounds;
 
 /**
- * BOSS 战斗背景音乐 SoundInstance。
+ * BOSS 战斗 BGM 实例。
  * <p>
- * 行为：
- * <ul>
- *   <li>初次播放（Boss 召唤）：立即全音量，无淡入</li>
- *   <li>后续循环：0.5 秒淡入，提前 1 秒从上一轮交叉过渡</li>
- *   <li>脱战/死亡时：调用 {@link #fadeOut()} 2 秒淡出并停止</li>
- * </ul>
+ * 使用 {@link SoundSource#RECORDS} 音源，原版 MusicManager 只管理 MUSIC 音源，
+ * 因此任何游戏音乐、环境音都无法停止或压低本 BGM（叠加于任何音乐之上且不可被覆盖）。
  * <p>
- * 不启用原生 {@code looping=true}，改为手动循环 + 交叉淡入淡出。
- * 循环时机由 {@link #SOUND_DURATION_TICKS} 预估曲目时长控制。
+ * 采用原生 {@code looping=true} 实现无缝循环；进入战斗时若 {@code immediate=true}
+ * 则直接满音量，否则从 0 淡入；脱战时调用 {@link #fadeOut()} 进行 2 秒淡出。
  */
-public class BossMusicSoundInstance extends AbstractSoundInstance implements TickableSoundInstance {
+public class BossMusicSoundInstance extends AbstractTickableSoundInstance {
 
-    /** 预估曲目时长（tick）。7.6MB OGG ≈ 180 秒 = 3600 tick */
-    public static final int SOUND_DURATION_TICKS = 3600;
+    /** 单次淡入/淡出时长（秒） */
+    public static final float FADE_SECONDS = 2.0f;
 
-    /** 循环淡入时长：0.5 秒 = 10 tick */
-    private static final int FADE_IN_TICKS = 10;
+    private final float targetVolume = 1.0f;
+    private Phase phase = Phase.FADE_IN;
 
-    /** 交叉淡出提前量：1 秒 = 20 tick（用于循环交叉过渡） */
-    private static final int CROSSFADE_LEAD_TICKS = 20;
-
-    /** 脱战/死亡淡出时长：2 秒 = 40 tick */
-    private static final int FADE_OUT_TICKS = 40;
-
-    private boolean stopped = false;
-    private boolean fadingIn = false;
-    private boolean fadingOut = false;
-    private int fadeTimer = 0;
-    private int elapsedTicks = 0;
-
-    /** 淡出期间的淡出总时长 */
-    private int fadeOutDuration = CROSSFADE_LEAD_TICKS;
-
-    /** 以当前音量作为淡出基准 */
-    private float baseVolume = 1.0f;
-
-    /**
-     * @param firstPlay true=初次播放（满音量，无淡入）；false=循环播放（0 音量起，0.5 秒淡入）
-     */
-    public BossMusicSoundInstance(boolean firstPlay) {
-        super(ModSounds.BOSS_FIGHT_MUSIC.get(), SoundSource.MUSIC, SoundInstance.createUnseededRandom());
-        this.looping = false; // 手动循环，不依赖原声引擎
+    public BossMusicSoundInstance(boolean immediate) {
+        super(ModSounds.BOSS_FIGHT_MUSIC.get(), SoundSource.RECORDS, RandomSource.create());
         this.attenuation = SoundInstance.Attenuation.NONE;
         this.relative = true;
-        if (firstPlay) {
-            this.volume = 1.0f;
-        } else {
-            this.volume = 0.0f;
-            this.fadingIn = true;
-        }
+        this.looping = true;
+        this.volume = immediate ? targetVolume : 0.0f;
+    }
+
+    /** 触发淡出（2 秒后自然停止） */
+    public void fadeOut() {
+        phase = Phase.FADE_OUT;
     }
 
     @Override
     public void tick() {
-        if (stopped) return;
+        if (phase == Phase.DONE) return;
 
-        elapsedTicks++;
-
-        // 淡入处理
-        if (fadingIn) {
-            fadeTimer++;
-            this.volume = Math.min((float) fadeTimer / FADE_IN_TICKS, 1.0f);
-            if (fadeTimer >= FADE_IN_TICKS) {
-                fadingIn = false;
-                this.volume = 1.0f;
-            }
+        float step = targetVolume / (FADE_SECONDS * 20f);
+        switch (phase) {
+            case FADE_IN:
+                this.volume = Math.min(targetVolume, this.volume + step);
+                if (this.volume >= targetVolume) {
+                    this.volume = targetVolume;
+                    phase = Phase.PLAYING;
+                }
+                break;
+            case PLAYING:
+                break;
+            case FADE_OUT:
+                this.volume -= step;
+                if (this.volume <= 0.001f) {
+                    this.volume = 0.0f;
+                    phase = Phase.DONE;
+                }
+                break;
         }
-
-        // 淡出处理
-        if (fadingOut) {
-            fadeTimer++;
-            float progress = (float) fadeTimer / fadeOutDuration;
-            this.volume = Math.max(0.0f, baseVolume * (1.0f - progress));
-            if (fadeTimer >= fadeOutDuration) {
-                this.stopped = true;
-                this.volume = 0.0f;
-                Minecraft.getInstance().getSoundManager().stop(this);
-            }
-        }
-
-        // 提前 1 秒发起循环交叉淡入淡出（仅在未淡出状态下触发）
-        if (!fadingOut && !stopped && elapsedTicks >= SOUND_DURATION_TICKS - CROSSFADE_LEAD_TICKS) {
-            beginCrossfade();
-        }
-    }
-
-    /** 开始交叉淡出并通知 Handler 准备下一轮播放 */
-    private void beginCrossfade() {
-        fadingOut = true;
-        fadeTimer = 0;
-        fadeOutDuration = CROSSFADE_LEAD_TICKS;
-        baseVolume = this.volume;
-        BossMusicHandler.scheduleNextLoop();
-    }
-
-    /** 脱战/死亡时调用：2 秒淡出 */
-    public void fadeOut() {
-        if (fadingOut || stopped) return;
-        fadingIn = false;
-        fadingOut = true;
-        fadeTimer = 0;
-        fadeOutDuration = FADE_OUT_TICKS;
-        baseVolume = this.volume;
     }
 
     @Override
     public boolean isStopped() {
-        return stopped;
+        return phase == Phase.DONE;
     }
+
+    private enum Phase { FADE_IN, PLAYING, FADE_OUT, DONE }
 }

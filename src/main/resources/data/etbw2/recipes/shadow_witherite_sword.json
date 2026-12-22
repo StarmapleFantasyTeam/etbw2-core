@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "W",
+    "W",
+    "S"
+  ],
+  "key": {
+    "W": { "item": "etbw2:shadow_witherite" },
+    "S": { "item": "etbw2:shadow_stick" }
+  },
+  "result": { "item": "etbw2:shadow_witherite_sword" }
+}

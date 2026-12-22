@@ -1,0 +1,12 @@
+{
+  "name": "Abyssal Shadow Troll - Story",
+  "icon": "minecraft:obsidian",
+  "category": "etbw2:main_bosses",
+  "advancement": "etbw2:kill/abyssal_troll",
+  "pages": [
+    {
+      "type": "text",
+      "text": "The final boss (ninth of the main challenge), an original entity of the etbw2 core mod. Its backstory and the finale are collected in \"Abyssal Shadow Troll - Story\" - unlocked after defeating it.\n\nThis page keeps its skill mechanics and combat data."
+    }
+  ]
+}

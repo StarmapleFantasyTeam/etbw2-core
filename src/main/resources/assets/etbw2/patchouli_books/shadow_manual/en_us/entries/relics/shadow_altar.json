@@ -1,0 +1,16 @@
+{
+  "name": "Abyssal Altar",
+  "icon": "minecraft:crying_obsidian",
+  "category": "etbw2:relics",
+  "pages": [
+    {
+      "type": "text",
+      "text": "The two-step ritual block where the Abyssal Shadow Troll is summoned."
+    },
+    {
+      "type": "spotlight",
+      "item": "etbw2:shadow_altar",
+      "title": true
+    }
+  ]
+}

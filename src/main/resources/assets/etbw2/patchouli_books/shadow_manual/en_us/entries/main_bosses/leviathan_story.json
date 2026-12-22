@@ -1,0 +1,12 @@
+{
+  "name": "The Leviathan - Story",
+  "icon": "minecraft:heart_of_the_sea",
+  "category": "etbw2:main_bosses",
+  "advancement": "etbw2:kill/leviathan",
+  "pages": [
+    {
+      "type": "text",
+      "text": "The avatar of the abyssal rift — it claims no motive of its own, only the devouring of false light."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+# cg_forest / ja_jp / dialogue / main.sfst — 2.2.6 全量 SFST 转换（1:1 格式等价）
+# 每块第一行 = 字幕样式名（SFST typeOverride），第二行 = 时间轴，其后为台词正文
+# 与同名 .srt 的台词 / 时间轴完全一致；由 build_sfst_all.py 生成，请勿手工编辑
+etbw2_narrative_dialogue_player
+00:00:03,500 --> 00:00:07,500
+ここが暗影の源なのか……？
+
+etbw2_narrative_dialogue_player
+00:00:09,000 --> 00:00:15,500
+この森はもう暗影に蝕まれて、こんな化物の様相を呈していたとは——
+
+etbw2_narrative_dialogue_player
+00:00:17,000 --> 00:00:22,500
+今から影の星を探し、巨魔を召喚せねば——
+
+etbw2_narrative_dialogue_player
+00:00:24,500 --> 00:00:30,500
+待て——この地に『§d§l厄星§r』と呼ばれる生物がいるという話だったな。
+
+etbw2_narrative_dialogue_player
+00:00:32,000 --> 00:00:38,000
+『§d§l厄星§r』だ。倒せば影の星が手に入るかもしれない。
+

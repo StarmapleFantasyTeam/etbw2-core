@@ -1,0 +1,17 @@
+{
+  "name": "鐵桶門殭屍",
+  "icon": "minecraft:iron_ingot",
+  "category": "etbw2:monsters",
+  "pages": [
+    {
+      "type": "text",
+      "text": "『生於混沌』的殭屍，舉盾防禦。靠近揮動乾草叉造成傷害（35點血，8點盔甲）。\n斧頭砍它會觸發方塊破壞buff，此時它不再舉盾——PVZ既視感。"
+    },
+    {
+      "type": "text",
+      "title": "鐵桶門殭屍",
+      "text": "3D 模型預覽需安裝對應 BOSS 模組後才會顯示。",
+      "entity": "born_in_chaos_v1:door_knight"
+    }
+  ]
+}

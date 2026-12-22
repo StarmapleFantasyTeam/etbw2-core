@@ -1,0 +1,12 @@
+{
+  "name": "咒翼靈骸（Maledictus）·事紀",
+  "icon": "minecraft:iron_sword",
+  "category": "etbw2:main_bosses",
+  "advancement": "etbw2:kill/maledictus",
+  "pages": [
+    {
+      "type": "text",
+      "text": "寒苦監牢底層的幽靈武將，焰魔的寒霜映象；曾是暗影行者的同僚。\n《幽黯侵腐》（plot3）由暗影行者寫就、託付他保管，他被侵蝕後卷軸隨其沉入監牢；擊敗後他清醒片刻，把原本屬於引導者一脈的卷軸交還玩家。\n全災變唯一擁有「多色環讀招機制」的BOSS：綠環是留給怯懦者的最後仁慈（幽靈箭），紅環是給執刀者的終局預告（貫穿），橙環破盾。"
+    }
+  ]
+}

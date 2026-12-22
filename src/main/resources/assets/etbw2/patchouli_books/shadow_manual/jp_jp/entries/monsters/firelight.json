@@ -1,0 +1,17 @@
+{
+  "name": "Firelight",
+  "icon": "minecraft:blaze_powder",
+  "category": "etbw2:monsters",
+  "pages": [
+    {
+      "type": "text",
+      "text": "A small fiery bug that leaves a flame where it dies."
+    },
+    {
+      "type": "text",
+      "title": "Firelight",
+      "text": "3D モデルプレビューは対応する BOSS MOD の導入後に表示されます。",
+      "entity": "born_in_chaos_v1:firelight"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Shadow Magic Core",
+  "icon": "minecraft:heart_of_the_sea",
+  "category": "etbw2:relics",
+  "pages": [
+    {
+      "type": "text",
+      "text": "The stored energy that the Altar draws from a nearby Shadow Container during the ritual."
+    },
+    {
+      "type": "spotlight",
+      "item": "etbw2:shadow_magic_core",
+      "title": true
+    }
+  ]
+}

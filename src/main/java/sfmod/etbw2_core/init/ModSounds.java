@@ -27,6 +27,7 @@ public class ModSounds {
     public static final RegistryObject<SoundEvent> TROLL_DOOM_SPRINT = register("entity.troll.doom_sprint");
     public static final RegistryObject<SoundEvent> TROLL_SHADOW_SUMMON = register("entity.troll.shadow_summon");
     public static final RegistryObject<SoundEvent> TROLL_GLOOM_BEAM = register("entity.troll.gloom_beam");
+    public static final RegistryObject<SoundEvent> TROLL_GROUND_SMASH = register("entity.troll.ground_smash");
 
     private static RegistryObject<SoundEvent> register(String name) {
         return SOUND_EVENTS.register(name, () -> SoundEvent.createVariableRangeEvent(ShadowLoom.loc(name)));

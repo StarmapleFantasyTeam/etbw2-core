@@ -1,0 +1,17 @@
+{
+  "name": "Sludge",
+  "icon": "minecraft:mud",
+  "category": "etbw2:deep_dark",
+  "pages": [
+    {
+      "type": "text",
+      "text": "A sluggish 16-HP threat from the Otherside's gloomy marshes."
+    },
+    {
+      "type": "text",
+      "title": "Sludge",
+      "text": "3D model preview requires the corresponding boss mod to be installed.",
+      "entity": "deeperdarker:sludge"
+    }
+  ]
+}

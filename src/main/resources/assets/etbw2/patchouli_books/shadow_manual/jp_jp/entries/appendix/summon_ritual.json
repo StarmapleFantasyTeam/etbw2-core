@@ -1,0 +1,16 @@
+{
+  "name": "The Summoning Rite",
+  "icon": "minecraft:ender_eye",
+  "category": "etbw2:appendix",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Two steps at the Abyssal Altar: charge it with a Shadow Energy Field, then wake it with the Shadow Star and stored magic (500 souls, 100 energy)."
+    },
+    {
+      "type": "spotlight",
+      "item": "minecraft:ender_eye",
+      "title": true
+    }
+  ]
+}

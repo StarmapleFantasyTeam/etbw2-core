@@ -1,0 +1,40 @@
+{
+  "type": "minecraft:entity",
+  "random_sequence": "etbw2:entities/abyssal_shadow_troll",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "etbw2:shadow_soul"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "etbw2:shadow_magic_core"
+        }
+      ]
+    },
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 3,
+        "max": 8
+      },
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "etbw2:shadow_essence"
+        }
+      ]
+    }
+  ]
+}

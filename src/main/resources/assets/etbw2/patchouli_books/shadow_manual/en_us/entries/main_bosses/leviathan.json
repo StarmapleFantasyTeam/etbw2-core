@@ -1,0 +1,17 @@
+{
+  "name": "The Leviathan",
+  "icon": "minecraft:heart_of_the_sea",
+  "category": "etbw2:main_bosses",
+  "pages": [
+    {
+      "type": "text",
+      "text": "The fourth boss of the main challenge, from Cataclysm, a mutated behemoth lurking in the abyss. Its backstory is collected in \"The Leviathan - Story\" - unlocked after defeating it.\n\nThis page keeps combat mechanics and appearance info."
+    },
+    {
+      "type": "text",
+      "title": "The Leviathan",
+      "text": "3D model preview requires the corresponding boss mod to be installed.",
+      "entity": "cataclysm:leviathan"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Shadow Corrosion",
+  "icon": "minecraft:wither_rose",
+  "category": "etbw2:appendix",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Shadow damage ignores armor; corrosion ticks through milk and only a full Shadow Shell set blocks the debuff."
+    },
+    {
+      "type": "spotlight",
+      "item": "minecraft:wither_rose",
+      "title": true
+    }
+  ]
+}

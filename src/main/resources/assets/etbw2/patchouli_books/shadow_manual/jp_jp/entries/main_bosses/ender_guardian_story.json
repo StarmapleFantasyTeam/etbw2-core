@@ -1,0 +1,12 @@
+{
+  "name": "Ender Guardian・物語",
+  "icon": "minecraft:ender_eye",
+  "category": "etbw2:main_bosses",
+  "advancement": "etbw2:kill/ender_guardian",
+  "pages": [
+    {
+      "type": "text",
+      "text": "The last bulwark of the End — armor corroded by shadow, yet will unbroken."
+    }
+  ]
+}

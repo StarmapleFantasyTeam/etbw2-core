@@ -1,0 +1,17 @@
+{
+  "name": "悼亡者",
+  "icon": "minecraft:wither_rose",
+  "category": "etbw2:main_bosses",
+  "pages": [
+    {
+      "type": "text",
+      "text": "以悼亡召靈之儀所召之獸，出 Defiled 氏。其身世之章錄於《悼亡者·事紀》——既誅，方得啟覽。此頁惟存戰法形貌之要。"
+    },
+    {
+      "type": "text",
+      "title": "悼亡者",
+      "text": "三維模型之預覽，須安置對應 BOSS 模組方得顯。",
+      "entity": "defiledlands:the_mourner"
+    }
+  ]
+}

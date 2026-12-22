@@ -1,0 +1,16 @@
+{
+  "name": "暗影凋零晶",
+  "icon": "minecraft:netherite_ingot",
+  "category": "etbw2:relics",
+  "pages": [
+    {
+      "type": "text",
+      "text": "etbw2:shadow_witherite（KubeJS 側譯「暗影凋零錠」），另有方塊形態 etbw2:shadow_witherite_block「暗影凋零塊」。由災變凋靈錠（cataclysm:witherite_ingot）與暗影之地強化暗影金屬合成，一次出 2 個。\n用途：合成暗影凋靈劍、塔洛特斯之劍，並作為塔洛特斯頭盔/胸甲/護腿的核心材料。是把「災變的金屬」與「暗影」縫合到一起的產物。"
+    },
+    {
+      "type": "spotlight",
+      "item": "etbw2:shadow_witherite",
+      "title": true
+    }
+  ]
+}

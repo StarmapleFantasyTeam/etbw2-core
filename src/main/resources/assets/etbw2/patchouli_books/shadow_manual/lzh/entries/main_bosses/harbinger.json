@@ -1,0 +1,17 @@
+{
+  "name": "先驅者",
+  "icon": "minecraft:redstone",
+  "category": "etbw2:main_bosses",
+  "pages": [
+    {
+      "type": "text",
+      "text": "征伐之序第七位之獸，出灾变氏。其身世之章錄於《先驅者·事紀》——既誅，方得啟覽。此頁惟存戰法形貌之要。"
+    },
+    {
+      "type": "text",
+      "title": "先驅者",
+      "text": "三維模型之預覽，須安置對應 BOSS 模組方得顯。",
+      "entity": "cataclysm:harbinger"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+# plot4cg 先驱者濒死过场 · lzh · dialogue/weak.sfst
+# 每块第一行 = 字幕样式名（SFST typeOverride，需在 SubtitleTypeRegistry 已注册）
+# 第二行 = 时间轴（HH:MM:SS,mmm --> HH:MM:SS,mmm），其后为台词文本
+# system 行仅绑定先驱者第一人称幕布（FP 段显示）；口述句 5s/句
+# 本文件与同名 .srt / Plot4Lines.java 由 build_plot4.py 同源生成，请勿手工编辑
+
+etbw2_narrative_dialogue_plot4
+00:00:03,000 --> 00:00:08,000
+……吾……事……未……%x……終……也……
+
+etbw2_narrative_dialogue_plot4
+00:00:08,000 --> 00:00:13,000
+非……也……吾……猶……記……▓▒……其……主……
+
+etbw2_narrative_dialogue_plot4
+00:00:20,000 --> 00:00:25,000
+吾……主……猶……%……在……世……
+
+etbw2_narrative_dialogue_plot4
+00:01:04,000 --> 00:01:09,000
+願……君……好……運……

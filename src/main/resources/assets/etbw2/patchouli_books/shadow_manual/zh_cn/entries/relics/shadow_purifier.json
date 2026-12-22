@@ -1,0 +1,16 @@
+{
+  "name": "暗影净化器",
+  "icon": "minecraft:beacon",
+  "category": "etbw2:relics",
+  "pages": [
+    {
+      "type": "text",
+      "text": "etbw2:shadow_purifier，终局方块。把渊影魔魂放进去，即可净化一切暗影诅咒、改变这个世界。\n它对应本作的核心命题：暗影是「被封印的创伤」。击败渊影·黯噬巨魔会掉落渊影魔魂，但只有把魔魂放进这里净化消解，暗影才彻底褪去、光明重新照耀大地。"
+    },
+    {
+      "type": "spotlight",
+      "item": "etbw2:shadow_purifier",
+      "title": true
+    }
+  ]
+}

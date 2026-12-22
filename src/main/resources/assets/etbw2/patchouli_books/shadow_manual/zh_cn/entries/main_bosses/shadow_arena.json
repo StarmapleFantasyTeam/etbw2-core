@@ -1,0 +1,16 @@
+{
+  "name": "暗影竞技场",
+  "icon": "minecraft:crying_obsidian",
+  "category": "etbw2:main_bosses",
+  "pages": [
+    {
+      "type": "text",
+      "text": "核心模组 etbw2 2.1.0 自带结构 etbw2:shadow_arena（structures/shadow_arena.nbt），语言文件标为「[探光2自制] 暗影竞技场（Shadow Arena）」。99×99 正方形场地，以中心渊影祭坛为基准判定参战与脱战。\n降临演出：仪式校验通过后 5 秒空间扭曲 + 专属 BGM「终末之渊」→ 降临爆炸 → 生成 BOSS（演出期间无敌）。失败会逐项提示：错误维度、无储存器、无魔能核心、能量不足、渊影之星储能不足。\n场地三件套：渊影祭坛（两步式召唤）、暗影储存器（5 格内供能）、暗影净化器（终局净化渊影魔魂）；结构由 has_structure 生物群系标签控制自然生成。"
+    },
+    {
+      "type": "spotlight",
+      "item": "etbw2:shadow_altar",
+      "title": true
+    }
+  ]
+}

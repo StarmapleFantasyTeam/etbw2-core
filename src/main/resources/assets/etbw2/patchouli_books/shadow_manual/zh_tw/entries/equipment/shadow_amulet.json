@@ -1,0 +1,21 @@
+{
+ "name": "暗影護身符",
+ "icon": "minecraft:amethyst_shard",
+ "category": "etbw2:equipment",
+ "pages": [
+  {
+   "type": "text",
+   "text": "etbw2:shadow_amulet，飾品模組主護符，裝備在「尋光勇士的護身符」槽位。tooltip 明確其能力：免疫暗影巨魔的暗影傷害（Immune to Shadow Damnation），並按等級提供抗性、力量、再生、速度四類增益。\n等級與耐久（模組配置預設值）：最高 5 級；最大耐久 = 200 + (等級-1)×120（1 級 200、5 級 680）。鐵砧用暗影精華升級（基礎 5 級經驗、每升一級遞增 3 級，升級順帶回 60 耐久）；用暗影結晶修補（每次回 60 耐久、耗 3 級經驗）。\n僅在暗影之地 / 末地生效；耐久按各等級設定的間隔與點數持續消耗（drainInterval / drainAmount），耗盡即全部失效。等級影響增益強度、耐久上限與消耗速率，不影響「免疫暗影傷害」這條。"
+  },
+  {
+   "type": "text",
+   "text": "與終局 BOSS 聯動：核心模組配置 amuletExemptLevel 預設 4、abyssalPullExemptDistance 預設 25 格——佩戴 4 級以上護符且在 25 格外被「淵影牽引」鎖定時可掙脫；開局就貼進 25 格內則無豁免。"
+  },
+  {
+   "type": "text",
+   "text": "物品預覽需安裝對應組件後才會顯示：etbw2:shadow_amulet（飾品聯動物品，需安裝 etbw2-curios 附屬模組）。未安裝時以此文字條目代替。",
+   "item": "etbw2:shadow_amulet"
+  }
+ ],
+ "flag": "mod:etbw2"
+}

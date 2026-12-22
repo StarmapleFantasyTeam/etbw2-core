@@ -1,0 +1,16 @@
+{
+  "name": "暗影甲殼套裝",
+  "icon": "minecraft:netherite_chestplate",
+  "category": "etbw2:equipment",
+  "pages": [
+    {
+      "type": "text",
+      "text": "etbw2:shadow_shell_helmet / chestplate / leggings / boots，由暗影甲殼 + 暗影凋零晶 + 暗影之地強化暗影金屬套合成。\n核心作用：全套可免疫暗影腐蝕 debuff（腐蝕每秒固定造成暗影傷害，喝奶解不掉，只有全套暗影甲殼能免）；對技能附帶的暗影傷害只能減免、不能免疫。\n在淵影·黯噬巨魔戰裡，全套甲殼還是「淵影球 × 暗影凋靈劍」回血路徑的前提：攔截淵影球可回造成傷害的一半，持凋靈劍攻擊任意生物可回血並補 2 點耐久。"
+    },
+    {
+      "type": "spotlight",
+      "item": "etbw2:shadow_shell_chestplate",
+      "title": true
+    }
+  ]
+}

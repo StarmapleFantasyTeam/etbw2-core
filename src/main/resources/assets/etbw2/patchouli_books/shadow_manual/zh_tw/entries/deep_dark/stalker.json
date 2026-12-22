@@ -1,0 +1,17 @@
+{
+  "name": "潛行者",
+  "icon": "minecraft:ender_pearl",
+  "category": "etbw2:deep_dark",
+  "pages": [
+    {
+      "type": "text",
+      "text": "幽邃黑暗的BOSS級怪物，實體 deeperdarker:stalker，200點血、4點盔甲，擊退抗性高，周圍顯示Boss血條。\n會進礦車/船，水中/熔岩上漂浮；被攻擊有機率召喚幽匿水蛭。兩種攻擊方式，技能持續10秒。"
+    },
+    {
+      "type": "text",
+      "title": "潛行者",
+      "text": "3D 模型預覽需安裝對應 BOSS 模組後才會顯示。",
+      "entity": "deeperdarker:stalker"
+    }
+  ]
+}

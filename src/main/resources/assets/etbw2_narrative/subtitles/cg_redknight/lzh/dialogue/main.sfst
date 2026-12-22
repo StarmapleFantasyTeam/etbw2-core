@@ -1,0 +1,47 @@
+# cg_redknight / lzh / dialogue / main.sfst — 2.2.6 全量 SFST 转换（1:1 格式等价）
+# 每块第一行 = 字幕样式名（SFST typeOverride），第二行 = 时间轴，其后为台词正文
+# 与同名 .srt 的台词 / 时间轴完全一致；由 build_sfst_all.py 生成，请勿手工编辑
+etbw2_narrative_dialogue
+00:00:06,500 --> 00:00:09,000
+§7§o……吾臥幾何？
+
+etbw2_narrative_dialogue
+00:00:09,000 --> 00:00:11,500
+§7§o此甲也，何鐵鏽之氣盈之。
+
+etbw2_narrative_dialogue
+00:00:16,000 --> 00:00:19,500
+§7§o非也。彼假吾軀，塑為空殼。
+
+etbw2_narrative_dialogue
+00:00:19,500 --> 00:00:22,500
+§7§o有血肉，有吾憶，能言……其中無人。
+
+etbw2_narrative_dialogue
+00:00:23,500 --> 00:00:27,000
+§7§o吾自入暗影。然彼未改吾——惟壓吾於下耳。
+
+etbw2_narrative_dialogue
+00:00:27,000 --> 00:00:30,000
+§7§o久壓此壇之下。殼碎，吾方……醒。
+
+etbw2_narrative_dialogue
+00:00:30,500 --> 00:00:34,000
+§7§o汝尚須前行。誅昇星，則落暗影能量場。
+
+etbw2_narrative_dialogue
+00:00:34,000 --> 00:00:37,000
+§7§o攜之詣淵影之壇……力足，則門後之獸醒。
+
+etbw2_narrative_dialogue
+00:00:37,500 --> 00:00:40,000
+§7§o淵影·黯噬巨魔。不可誅——戰罷，惟淨化之。
+
+etbw2_narrative_dialogue
+00:00:40,000 --> 00:00:43,000
+§7§o吾猶記……其胸暗紫之光，不可禦。毋遠離祭壇。
+
+etbw2_narrative_dialogue
+00:00:43,000 --> 00:00:47,000
+§7§o……臥久矣。往林之深處，血色之根猶在下。此冊非吾所書——彼假吾手書之。受之。
+

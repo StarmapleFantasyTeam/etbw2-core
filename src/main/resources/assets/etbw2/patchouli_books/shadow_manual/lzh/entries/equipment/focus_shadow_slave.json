@@ -1,0 +1,16 @@
+{
+ "name": "影奴聚晶 · 冥影召役",
+ "icon": "minecraft:soul_sand",
+ "category": "etbw2:equipment",
+ "pages": [
+  {
+   "type": "text",
+   "text": "etbw2:focus_shadow_slave。基礎形態：召喚標準數量僕從；過載形態：召喚數量翻倍，且所有僕從附加力量 II 與速度 II 效果。\n對應巨魔大招「冥影召役」——暗影編織者與暗影漩渦的混合召役，召喚物免疫巨魔傷害、也不攻擊巨魔。"
+  },
+  {
+   "type": "text",
+   "text": "此物之圖，須得所依之件方顯：etbw2:focus_shadow_slave（Goety 聯動之物，須裝 Goety）。未得，則以此文代之。",
+   "item": "etbw2:focus_shadow_slave"
+  }
+ ]
+}

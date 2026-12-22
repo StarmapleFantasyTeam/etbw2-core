@@ -1,0 +1,17 @@
+{
+  "name": "The Shattered",
+  "icon": "minecraft:sculk",
+  "category": "etbw2:deep_dark",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Blind like the Warden, senses by vibration; drops soul dust."
+    },
+    {
+      "type": "text",
+      "title": "The Shattered",
+      "text": "3D モデルプレビューは対応する BOSS MOD の導入後に表示されます。",
+      "entity": "deeperdarker:shattered"
+    }
+  ]
+}

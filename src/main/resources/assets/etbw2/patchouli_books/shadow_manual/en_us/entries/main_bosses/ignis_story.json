@@ -1,0 +1,12 @@
+{
+  "name": "Ignis - Story",
+  "icon": "minecraft:blaze_powder",
+  "category": "etbw2:main_bosses",
+  "advancement": "etbw2:kill/ignis",
+  "pages": [
+    {
+      "type": "text",
+      "text": "The god of the Flame Arena, the fiery mirror of Maledictus, who enjoys battle itself."
+    }
+  ]
+}

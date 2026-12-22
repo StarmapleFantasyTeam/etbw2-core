@@ -1,0 +1,16 @@
+{
+  "name": "Shadow Stick",
+  "icon": "minecraft:stick",
+  "category": "etbw2:relics",
+  "pages": [
+    {
+      "type": "text",
+      "text": "The grip component of the Talotes Sword, made from Shadow Essence and a stick."
+    },
+    {
+      "type": "spotlight",
+      "item": "etbw2:shadow_stick",
+      "title": true
+    }
+  ]
+}

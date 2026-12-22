@@ -1,0 +1,17 @@
+{
+  "name": "Shriek Worm",
+  "icon": "minecraft:sculk",
+  "category": "etbw2:deep_dark",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Emerges from sculked blocks when stepped on, striking within 7 blocks."
+    },
+    {
+      "type": "text",
+      "title": "Shriek Worm",
+      "text": "3D モデルプレビューは対応する BOSS MOD の導入後に表示されます。",
+      "entity": "deeperdarker:shriek_worm"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "尖嘯匿蠕",
+  "icon": "minecraft:sculk",
+  "category": "etbw2:deep_dark",
+  "pages": [
+    {
+      "type": "text",
+      "text": "幽邃黑暗的怪物，實體 deeperdarker:shriek_worm。踩踏被蟲蝕的幽匿塊時生成，100點血。\n攻擊半徑7格內玩家，造成7點傷害；失去目標1分鐘後回到地下。"
+    },
+    {
+      "type": "text",
+      "title": "尖嘯匿蠕",
+      "text": "三維模型之預覽，須安置對應 BOSS 模組方得顯。",
+      "entity": "deeperdarker:shriek_worm"
+    }
+  ]
+}

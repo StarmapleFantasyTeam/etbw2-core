@@ -1,0 +1,17 @@
+{
+  "name": "铁桶门僵尸",
+  "icon": "minecraft:iron_ingot",
+  "category": "etbw2:monsters",
+  "pages": [
+    {
+      "type": "text",
+      "text": "『生于混沌』的僵尸，举盾防御。靠近挥动干草叉造成伤害（35点血，8点盔甲）。\n斧头砍它会触发方块破坏buff，此时它不再举盾——PVZ既视感。"
+    },
+    {
+      "type": "text",
+      "title": "铁桶门僵尸",
+      "text": "3D 模型预览需安装对应 BOSS 模组后才会显示。",
+      "entity": "born_in_chaos_v1:door_knight"
+    }
+  ]
+}

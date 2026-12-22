@@ -1,0 +1,17 @@
+{
+  "name": "幽匿水蛭",
+  "icon": "minecraft:sculk",
+  "category": "etbw2:deep_dark",
+  "pages": [
+    {
+      "type": "text",
+      "text": "幽邃黑暗的幽匿生物，實體 deeperdarker:sculk_leech。潛行者被攻擊時有機率召喚出的小型眷屬。\n常成簇附著、貼地擾動，是幽冥生態裡最基礎的騷擾單位；與暗影漩渦、暗影編織者這類「暗影具象體」不同，它是有血肉的原生生物。"
+    },
+    {
+      "type": "text",
+      "title": "幽匿水蛭",
+      "text": "3D 模型預覽需安裝對應 BOSS 模組後才會顯示。",
+      "entity": "deeperdarker:sculk_leech"
+    }
+  ]
+}

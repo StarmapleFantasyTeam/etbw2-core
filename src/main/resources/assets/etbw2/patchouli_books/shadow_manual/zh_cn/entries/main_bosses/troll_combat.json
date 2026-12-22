@@ -1,0 +1,20 @@
+{
+  "name": "终局战斗 · 两阶段与场地",
+  "icon": "minecraft:nether_star",
+  "category": "etbw2:main_bosses",
+  "pages": [
+    {
+      "type": "text",
+      "text": "下列为核心模组 etbw2 2.1.0 的配置默认值（服务端配置 boss 段），整合包可自行调参：\n生命 2600；phaseTwoThreshold 1300（半血转阶段、血量不重置）；全阶段固定减伤 0.2857；一/二阶段移速倍率 1.56 / 1.66。\n场地：暗影竞技场为 99×99 正方形（arenaHalfSize 49），以中心祭坛判定参战；战斗半径 150 格，超出即脱战、50 格内重新锁定。脱战且 30 秒未受击后开始持续回血（每 2 秒 5 点）；召唤的小怪存活 30 秒并逐次衰减。"
+    },
+    {
+      "type": "text",
+      "text": "节奏：空闲时每 15 秒从 11 式技能池抽一招（skillCooldownSeconds）；普攻间隔 60 tick，一/二阶段近战 4 / 6 点、挥爪 6 / 10 点。暗影伤害走 etbw2:shadow_damnation，配「暗影腐蚀」效果；黯魂射线长 25 格（判定至 64 格）、单次 5 点。\n收束：击杀写入 etbw2_boss_progress 并掉落渊影魔魂 / 魔能核心 / 暗影精华；佩戴 4 级以上暗影护身符（amuletExemptLevel 默认 4）且在 25 格外，可挣脱「渊影牵引」。"
+    },
+    {
+      "type": "spotlight",
+      "item": "minecraft:nether_star",
+      "title": true
+    }
+  ]
+}

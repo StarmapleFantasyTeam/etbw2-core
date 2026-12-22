@@ -1,0 +1,12 @@
+{
+  "name": "Queen Bee・物語",
+  "icon": "minecraft:honeycomb",
+  "category": "etbw2:main_bosses",
+  "advancement": "etbw2:kill/queen_bee",
+  "pages": [
+    {
+      "type": "text",
+      "text": "The first to be shadow-touched — a villager turned monster, the emotional anchor of the shadow line."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "暗影手册",
+  "landing_text": "《暗影手册》——探光2 的暗面档案。$(br2)暗影不是「恶」，而是被封印的创伤；这里的每一头怪物、每一件器物、每一块幽匿水晶，都是这股现象的不同切面。",
+  "version": "5",
+  "i18n": true,
+  "show_toasts": true,
+  "open_sound": "minecraft:item.book.page_turn",
+  "index_icon": "minecraft:book",
+  "use_resource_pack": true
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Spore King - Story",
+  "icon": "minecraft:red_mushroom",
+  "category": "etbw2:main_bosses",
+  "advancement": "etbw2:kill/spore_king",
+  "pages": [
+    {
+      "type": "text",
+      "text": "The least personified boss — pure alien instinct that only knows how to digest."
+    }
+  ]
+}

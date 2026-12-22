@@ -1,0 +1,16 @@
+{
+  "name": "Shadow Soul",
+  "icon": "minecraft:ghast_tear",
+  "category": "etbw2:relics",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Dropped by the Abyssal Shadow Troll; placed in the Shadow Purifier it cleanses every shadow curse."
+    },
+    {
+      "type": "spotlight",
+      "item": "etbw2:shadow_soul",
+      "title": true
+    }
+  ]
+}

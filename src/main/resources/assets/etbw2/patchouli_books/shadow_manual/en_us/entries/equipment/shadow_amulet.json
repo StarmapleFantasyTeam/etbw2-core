@@ -1,0 +1,17 @@
+{
+ "name": "Shadow Amulet",
+ "icon": "minecraft:amethyst_shard",
+ "category": "etbw2:equipment",
+ "pages": [
+  {
+   "type": "text",
+   "text": "A tiered Curios amulet (max tier 5) granting Resistance/Strength/Regeneration/Speed in Shadowlands & the End, immune to Shadow Damnation, and the only escape from the Abyssal Pull at tier 4+."
+  },
+  {
+   "type": "text",
+   "text": "Item preview requires the related component: etbw2:shadow_amulet (Curios integration item, requires the etbw2-curios addon). This text page is shown instead.",
+   "item": "etbw2:shadow_amulet"
+  }
+ ],
+ "flag": "mod:etbw2"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "淤泥",
+  "icon": "minecraft:mud",
+  "category": "etbw2:deep_dark",
+  "pages": [
+    {
+      "type": "text",
+      "text": "幽邃黑暗的怪物，实体 deeperdarker:sludge，16点血、4点攻击。\n幽冥暗影沼泽中缓慢逼近的黏腻威胁，是幽邃生态里最基础的敌对单位。"
+    },
+    {
+      "type": "text",
+      "title": "淤泥",
+      "text": "3D 模型预览需安装对应 BOSS 模组后才会显示。",
+      "entity": "deeperdarker:sludge"
+    }
+  ]
+}

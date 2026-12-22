@@ -1,0 +1,17 @@
+{
+  "name": "暗影編織者",
+  "icon": "minecraft:string",
+  "category": "etbw2:shadow_kin",
+  "pages": [
+    {
+      "type": "text",
+      "text": "來源暗影之地4，實體 shadowlands:shadow。暗影的「蔓延面」具象化，非生命體。\n負責將暗影擴散到世界各處，是暗影侵蝕的「觸手」——它織出的網，正是暗影向維度深處延伸的脈絡。"
+    },
+    {
+      "type": "text",
+      "title": "暗影編織者",
+      "text": "3D 模型預覽需安裝對應 BOSS 模組後才會顯示。",
+      "entity": "shadowlands:shadow"
+    }
+  ]
+}

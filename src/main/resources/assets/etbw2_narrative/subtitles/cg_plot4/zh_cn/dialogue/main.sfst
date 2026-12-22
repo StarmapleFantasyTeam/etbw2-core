@@ -1,0 +1,37 @@
+# plot4cg 先驱者濒死过场 · zh_cn · dialogue/main.sfst
+# 每块第一行 = 字幕样式名（SFST typeOverride，需在 SubtitleTypeRegistry 已注册）
+# 第二行 = 时间轴（HH:MM:SS,mmm --> HH:MM:SS,mmm），其后为台词文本
+# system 行仅绑定先驱者第一人称幕布（FP 段显示）；口述句 5s/句
+# 本文件与同名 .srt / Plot4Lines.java 由 build_plot4.py 同源生成，请勿手工编辑
+
+etbw2_narrative_dialogue_plot4
+00:00:15,000 --> 00:00:20,000
+……听……着……寻光……勇士……
+
+etbw2_narrative_dialogue_plot4
+00:00:25,000 --> 00:00:30,000
+暗紫的……{#924EC7}污秽群系{-end}……还在……蔓延……
+
+etbw2_narrative_dialogue_plot4
+00:00:30,000 --> 00:00:35,000
+去……找……{#924EC7}招魂坛{-end}……
+
+etbw2_narrative_dialogue_plot4
+00:00:35,000 --> 00:00:40,000
+用……{#924EC7}悲伤人偶{-end}……唤……醒……他……
+
+etbw2_narrative_dialogue_plot4
+00:00:41,000 --> 00:00:46,000
+但……他……已经……不是……主人……了……
+
+etbw2_narrative_dialogue_plot4
+00:00:46,000 --> 00:00:51,000
+是{#924EC7}「悼亡者」{-end}……力量……深不可测……小……心……
+
+etbw2_narrative_dialogue_plot4
+00:00:51,000 --> 00:00:56,000
+他……{#924EC7}暗影能量{-end}……溢出……{#924EC7}时间{-end}……会……被……{#924EC7}扭曲{-end}……
+
+etbw2_narrative_dialogue_plot4
+00:00:59,000 --> 00:01:04,000
+击败他……你……会……得到……新的……线索……

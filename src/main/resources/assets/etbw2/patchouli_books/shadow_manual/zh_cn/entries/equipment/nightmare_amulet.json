@@ -1,0 +1,17 @@
+{
+ "name": "梦魇护身符",
+ "icon": "minecraft:phantom_membrane",
+ "category": "etbw2:equipment",
+ "pages": [
+  {
+   "type": "text",
+   "text": "etbw2:nightmare_amulet，饰品模组第二件护符，与主护符共用「寻光勇士的护身符」槽位（在 curios 标签里标为 required:false）。\n佩戴后免疫梦魇循踪兽攻击附带的两种负面效果：恐惧凝视（born_in_chaos_v1:gaze_of_terror）与魔力耗尽（born_in_chaos_v1:magic_depletion）——把「第三夜起被追猎」这条环境威胁变成可管理的风险。\n前置：仅在安装了「生于混沌（Born in Chaos）」模组时才会注册该物品；缺失时槽位仍可用，只是没有这件护符。"
+  },
+  {
+   "type": "text",
+   "text": "物品预览需安装对应组件后才会显示：etbw2:nightmare_amulet（饰品联动物品，需安装 etbw2-curios 附属模组）。未安装时以此文字条目代替。",
+   "item": "etbw2:nightmare_amulet"
+  }
+ ],
+ "flag": "mod:etbw2"
+}

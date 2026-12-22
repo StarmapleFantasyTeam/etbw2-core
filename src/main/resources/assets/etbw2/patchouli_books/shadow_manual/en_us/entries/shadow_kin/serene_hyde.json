@@ -1,0 +1,17 @@
+{
+  "name": "Serene Hyde",
+  "icon": "minecraft:amethyst_shard",
+  "category": "etbw2:shadow_kin",
+  "pages": [
+    {
+      "type": "text",
+      "text": "A native villager of Arcanmira, the only one entirely untouched by shadow — the first 'normal light' in a hopeless tale."
+    },
+    {
+      "type": "text",
+      "title": "Serene Hyde",
+      "text": "3D model preview requires the corresponding boss mod to be installed.",
+      "entity": "arcanmira:serene_hyde"
+    }
+  ]
+}

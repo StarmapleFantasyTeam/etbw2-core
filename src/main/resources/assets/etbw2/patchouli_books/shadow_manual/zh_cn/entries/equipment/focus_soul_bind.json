@@ -1,0 +1,16 @@
+{
+ "name": "缚魂聚晶 · 幽黯囚笼",
+ "icon": "minecraft:chain",
+ "category": "etbw2:equipment",
+ "pages": [
+  {
+   "type": "text",
+   "text": "etbw2:focus_soul_bind。基础形态：提供标准半径的禁锢；过载形态：半径扩大 10 格，且冷却要等污染区结束后才开始计算。\n对应巨魔大招「幽黯囚笼」——半径内的全高度暗影伤害，禁锢越久越难脱身。"
+  },
+  {
+   "type": "text",
+   "text": "物品预览需安装对应组件后才会显示：etbw2:focus_soul_bind（Goety 联动物品，需安装 Goety 后注册）。未安装时以此文字条目代替。",
+   "item": "etbw2:focus_soul_bind"
+  }
+ ]
+}

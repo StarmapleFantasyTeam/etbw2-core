@@ -7,6 +7,7 @@ import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.RegistryObject;
 import sfmod.etbw2_core.ShadowLoom;
 import sfmod.etbw2_core.entity.AbyssalShadowTroll;
+import sfmod.etbw2_core.entity.AbyssalOrbProjectile;
 import sfmod.etbw2_core.entity.ThrownShadowEnergyField;
 
 public class ModEntities {
@@ -33,4 +34,13 @@ public class ModEntities {
                             .clientTrackingRange(64)
                             .updateInterval(10)
                             .build("thrown_shadow_energy_field"));
+
+    // 渊影球——BOSS「渊影·黯噬巨魔」渊影球技能释放的追踪弹（仅暗影凋灵剑可拦截）
+    public static final RegistryObject<EntityType<AbyssalOrbProjectile>> ABYSSAL_ORB =
+            ENTITY_TYPES.register("abyssal_orb",
+                    () -> EntityType.Builder.<AbyssalOrbProjectile>of(AbyssalOrbProjectile::new, MobCategory.MISC)
+                            .sized(0.6f, 0.6f)
+                            .clientTrackingRange(64)
+                            .updateInterval(1)
+                            .build("abyssal_orb"));
 }

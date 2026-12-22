@@ -1,0 +1,16 @@
+{
+  "name": "暗影棒",
+  "icon": "minecraft:stick",
+  "category": "etbw2:relics",
+  "pages": [
+    {
+      "type": "text",
+      "text": "etbw2:shadow_stick（第三章），由暗影精华 + 木棍合成。\n用途是塔洛特斯之剑的握柄部件：暗影凋零晶 + 强化暗影金属 + 暗影棒，自上而下竖排合成。"
+    },
+    {
+      "type": "spotlight",
+      "item": "etbw2:shadow_stick",
+      "title": true
+    }
+  ]
+}

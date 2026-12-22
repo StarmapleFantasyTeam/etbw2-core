@@ -1,0 +1,16 @@
+{
+  "name": "暗影结晶",
+  "icon": "minecraft:amethyst_shard",
+  "category": "etbw2:relics",
+  "pages": [
+    {
+      "type": "text",
+      "text": "etbw2:shadow_crystal（第五章「驱散暗影迷雾」）。暗影精华进一步凝出的结晶形态。\n主要用途是在铁砧上修补暗影护身符的耐久——护身符耐久耗尽时所有能力都会失效，须靠它恢复。"
+    },
+    {
+      "type": "spotlight",
+      "item": "etbw2:shadow_crystal",
+      "title": true
+    }
+  ]
+}

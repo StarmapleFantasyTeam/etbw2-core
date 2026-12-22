@@ -1,0 +1,16 @@
+{
+  "name": "Shadow Container",
+  "icon": "minecraft:chiseled_stone_bricks",
+  "category": "etbw2:relics",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Holds the Magic Core within five blocks of the Altar and feeds energy into the rite."
+    },
+    {
+      "type": "spotlight",
+      "item": "etbw2:shadow_container",
+      "title": true
+    }
+  ]
+}

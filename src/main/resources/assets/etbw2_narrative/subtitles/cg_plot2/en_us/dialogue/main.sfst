@@ -1,0 +1,108 @@
+# cg_plot2 / en_us / dialogue / main.sfst — 2.2.6 全量 SFST 转换（1:1 格式等价）
+# 每块第一行 = 字幕样式名（SFST typeOverride），第二行 = 时间轴，其后为台词正文
+# 与同名 .srt 的台词 / 时间轴完全一致；由 build_sfst_all.py 生成，请勿手工编辑
+etbw2_narrative_dialogue
+00:00:00,000 --> 00:00:13,140
+Five hundred years ago, the 
+dragons dwelling in the 
+desert did not truly vanish...
+
+etbw2_narrative_dialogue
+00:00:13,140 --> 00:00:19,710
+...the moment you felled the 
+Pharaoh and laid the Light 
+Crystal in the sarcophagus—
+
+etbw2_narrative_dialogue
+00:00:19,710 --> 00:00:27,740
+—the Pharaoh's curse wholly 
+corrupted the entire desert,
+
+etbw2_narrative_dialogue
+00:00:27,740 --> 00:00:37,960
+...transforming those dragons 
+into the Ancient Wraiths they 
+are now.
+
+etbw2_narrative_dialogue
+00:00:37,960 --> 00:00:55,520
+They now slumber in the 
+deepest depths of the Cursed 
+Pyramid, awaiting awakening.
+
+etbw2_narrative_dialogue
+00:00:59,900 --> 00:01:10,850
+You must fell Husks to claim 
+the Thread of Curse entwined 
+about them...
+
+etbw2_narrative_dialogue
+00:01:10,850 --> 00:01:18,150
+...the Thread of Curse—
+
+etbw2_narrative_dialogue
+00:01:21,800 --> 00:01:33,480
+—and excavate the Forgotten 
+Orb from the ruins of the 
+desert pyramid. With these 
+two, rouse the sleeping 
+Ancient Wraith.
+
+etbw2_narrative_dialogue
+00:01:33,480 --> 00:01:40,780
+The moment the desert 
+necklace sank into the 
+wraith's broken husk, a 
+pharaoh's roar echoed from 
+the base of the tower—
+
+etbw2_narrative_dialogue
+00:01:40,780 --> 00:01:53,920
+Crowned in gilded regalia, 
+its undead form… slowly rises 
+amid the sandstorm.
+
+etbw2_narrative_dialogue
+00:01:53,920 --> 00:02:08,520
+You will at last face the 
+awakened Ancient Wraith, eye 
+to eye.
+
+etbw2_narrative_dialogue
+00:02:08,520 --> 00:02:21,660
+Defeat it, and lay the 
+ancient curse left by the 
+Pharaoh to rest—
+
+etbw2_narrative_dialogue
+00:02:21,660 --> 00:02:33,340
+—from its remains you will 
+glean a thread leading to the 
+truth,
+
+etbw2_narrative_dialogue
+00:02:33,340 --> 00:02:50,860
+...of what still lies sealed 
+beneath this desert.
+
+etbw2_narrative_dialogue
+00:02:50,860 --> 00:02:56,700
+Though the wraith has fallen 
+silent, the shadow-energy it 
+loosed upon waking has not 
+faded with it...
+
+etbw2_narrative_dialogue
+00:02:56,700 --> 00:03:00,350
+...beneath that freezing 
+prison, the same curse now 
+gnaws at the bones of a 
+legendary warrior of old.
+
+etbw2_narrative_dialogue
+00:03:00,350 --> 00:03:04,000
+The desert's curse was only 
+the beginning—the true 
+punishment of eternal winter 
+has only just been sealed.
+

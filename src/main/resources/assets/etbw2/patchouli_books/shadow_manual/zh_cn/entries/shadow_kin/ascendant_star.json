@@ -1,0 +1,17 @@
+{
+  "name": "昇星（阶段2）",
+  "icon": "minecraft:glowstone_dust",
+  "category": "etbw2:shadow_kin",
+  "pages": [
+    {
+      "type": "text",
+      "text": "来源暗影之地4，实体 shadowlands:ascendant_star_stage_2。暗影的「升格面」具象化，非生命体，存在阶段变化。\n与厄星同属暗影的多重切面，象征暗影力量的升格与扩张——当灾厄被承受，暗影便向更高处攀升。"
+    },
+    {
+      "type": "text",
+      "title": "昇星（阶段2）",
+      "text": "3D 模型预览需安装对应 BOSS 模组后才会显示。",
+      "entity": "shadowlands:ascendant_star_stage_2"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "暗影能量場",
+  "icon": "minecraft:echo_shard",
+  "category": "etbw2:relics",
+  "pages": [
+    {
+      "type": "text",
+      "text": "etbw2:shadow_energy_field（KubeJS 側配方名 shadow_force_field，「暗影能量核心」）。一次性道具：右鍵淵影祭壇即消耗並永久啟用祭壇。\n召喚儀式的步驟①道具：「暗影能量場已注入，淵影祭壇被永久喚醒」，同時淵影之星共鳴啟動。未持此物時祭壇會提示「祭壇尚在沉眠……需要用暗影能量場喚醒它」。\n合成需動用暗影精華、強化暗影金屬、懺悔精華、蹂躪錠、三座暗影之地雕像，以及幽黯水晶——是全流程材料的收束點之一。"
+    },
+    {
+      "type": "spotlight",
+      "item": "etbw2:shadow_energy_field",
+      "title": true
+    }
+  ]
+}

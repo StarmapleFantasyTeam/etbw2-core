@@ -1,0 +1,16 @@
+{
+  "name": "暗影儲存器",
+  "icon": "minecraft:chiseled_stone_bricks",
+  "category": "etbw2:relics",
+  "pages": [
+    {
+      "type": "text",
+      "text": "etbw2:shadow_container，儀式供能方塊。需放在淵影祭壇 5 格內，並存入淵影魔能核心。\n儀式校驗會依次檢查：有沒有儲存器、內部有沒有魔能核心、魔能點數夠不夠。它是把「暗影能量」量化成可消耗資源的中介軟體，讓召喚不再是一次性道具的堆疊，而是一場需要籌備的工程。"
+    },
+    {
+      "type": "spotlight",
+      "item": "etbw2:shadow_container",
+      "title": true
+    }
+  ]
+}

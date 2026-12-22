@@ -1,0 +1,17 @@
+{
+  "name": "Sculk Leech",
+  "icon": "minecraft:sculk",
+  "category": "etbw2:deep_dark",
+  "pages": [
+    {
+      "type": "text",
+      "text": "A small sculk parasite that the Stalker can summon when struck."
+    },
+    {
+      "type": "text",
+      "title": "Sculk Leech",
+      "text": "3D モデルプレビューは対応する BOSS MOD の導入後に表示されます。",
+      "entity": "deeperdarker:sculk_leech"
+    }
+  ]
+}

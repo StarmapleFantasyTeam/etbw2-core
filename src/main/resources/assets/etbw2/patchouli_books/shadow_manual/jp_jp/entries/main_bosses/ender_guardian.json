@@ -1,0 +1,17 @@
+{
+  "name": "Ender Guardian",
+  "icon": "minecraft:ender_eye",
+  "category": "etbw2:main_bosses",
+  "pages": [
+    {
+      "type": "text",
+      "text": "挑戦順序第八位のBOSS、出典：Cataclysm、ジ・エンド最後の壁。その素性は《Ender Guardian・物語》に収録——撃破後に閲覧解除。\n\nこのページは戦闘機構と外観情報を残す。"
+    },
+    {
+      "type": "text",
+      "title": "Ender Guardian",
+      "text": "3D モデルプレビューは対応する BOSS MOD の導入後に表示されます。",
+      "entity": "cataclysm:ender_guardian"
+    }
+  ]
+}

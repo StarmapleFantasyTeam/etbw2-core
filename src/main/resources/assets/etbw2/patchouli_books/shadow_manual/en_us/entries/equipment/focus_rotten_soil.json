@@ -1,0 +1,16 @@
+{
+ "name": "Focus: Rotten Soil",
+ "icon": "minecraft:mycelium",
+ "category": "etbw2:equipment",
+ "pages": [
+  {
+   "type": "text",
+   "text": "Basic lays a polluting trail; Overload bursts a contamination zone at feet or crosshair."
+  },
+  {
+   "type": "text",
+   "text": "Item preview requires the related component: etbw2:focus_rotten_soil (Goety-registered item, requires Goety). This text page is shown instead.",
+   "item": "etbw2:focus_rotten_soil"
+  }
+ ]
+}

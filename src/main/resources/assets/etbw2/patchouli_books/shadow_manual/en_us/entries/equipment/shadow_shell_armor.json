@@ -1,0 +1,16 @@
+{
+  "name": "Shadow Shell Armor",
+  "icon": "minecraft:netherite_chestplate",
+  "category": "etbw2:equipment",
+  "pages": [
+    {
+      "type": "text",
+      "text": "A full set blocks shadow corrosion and enables the Witherite Sword's orb-parry healing loop."
+    },
+    {
+      "type": "spotlight",
+      "item": "etbw2:shadow_shell_chestplate",
+      "title": true
+    }
+  ]
+}

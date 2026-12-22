@@ -1,0 +1,17 @@
+{
+  "name": "Ancient Remnant",
+  "icon": "minecraft:bone",
+  "category": "etbw2:main_bosses",
+  "pages": [
+    {
+      "type": "text",
+      "text": "The first boss of the main challenge, from Cataclysm, slumbering deep beneath the desert ruins. Its backstory is collected in \"Ancient Remnant - Story\" - unlocked after defeating it.\n\nThis page keeps combat mechanics and appearance info."
+    },
+    {
+      "type": "text",
+      "title": "Ancient Remnant",
+      "text": "3D model preview requires the corresponding boss mod to be installed.",
+      "entity": "cataclysm:ancient_remnant"
+    }
+  ]
+}

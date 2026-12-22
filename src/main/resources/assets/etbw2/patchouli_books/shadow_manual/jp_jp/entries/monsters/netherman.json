@@ -1,0 +1,17 @@
+{
+  "name": "Netherman",
+  "icon": "minecraft:netherite_sword",
+  "category": "etbw2:monsters",
+  "pages": [
+    {
+      "type": "text",
+      "text": "A three-phase 450-HP boss of the Knight Quest, summoned from a charged chalice."
+    },
+    {
+      "type": "text",
+      "title": "Netherman",
+      "text": "3D モデルプレビューは対応する BOSS MOD の導入後に表示されます。",
+      "entity": "knightquest:netherman"
+    }
+  ]
+}

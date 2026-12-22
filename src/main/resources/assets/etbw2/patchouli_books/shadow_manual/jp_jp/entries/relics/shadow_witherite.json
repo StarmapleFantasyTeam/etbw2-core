@@ -1,0 +1,16 @@
+{
+  "name": "Shadow Witherite",
+  "icon": "minecraft:netherite_ingot",
+  "category": "etbw2:relics",
+  "pages": [
+    {
+      "type": "text",
+      "text": "A Cataclysm witherite ingot fused with enhanced shadowmetal — feeds the Witherite Sword and Talotes gear."
+    },
+    {
+      "type": "spotlight",
+      "item": "etbw2:shadow_witherite",
+      "title": true
+    }
+  ]
+}

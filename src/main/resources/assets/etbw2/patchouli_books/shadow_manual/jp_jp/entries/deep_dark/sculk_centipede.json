@@ -1,0 +1,17 @@
+{
+  "name": "Sculk Centipede",
+  "icon": "minecraft:bone",
+  "category": "etbw2:deep_dark",
+  "pages": [
+    {
+      "type": "text",
+      "text": "A native sculk arthropod of the Otherside, part of the Deep Dark's baseline fauna."
+    },
+    {
+      "type": "text",
+      "title": "Sculk Centipede",
+      "text": "3D モデルプレビューは対応する BOSS MOD の導入後に表示されます。",
+      "entity": "deeperdarker:sculk_centipede"
+    }
+  ]
+}

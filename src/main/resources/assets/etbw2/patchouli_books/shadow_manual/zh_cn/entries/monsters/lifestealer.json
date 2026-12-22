@@ -1,0 +1,17 @@
+{
+  "name": "窃命者",
+  "icon": "minecraft:wither_skeleton_skull",
+  "category": "etbw2:monsters",
+  "pages": [
+    {
+      "type": "text",
+      "text": "来源生于混沌（Born in Chaos），实体 born_in_chaos_v1:lifestealer_trueform。精英级小型BOSS，混沌原生具象体——与暗影系不属于同一条起源线。\n它生于混沌本身，是「生命被窃取」这一现象在混沌中凝出的具象，顺着维度裂隙爬进这个世界。第六夜降临（光照≤8）。聊天栏入侵警告「一些强力的东西在入侵你的世界」是世界能给出的最后预警。\n机制：隐匿形态裹斗篷，遇敌掀伪装进真形态并触发黑暗溅射；攻击附加生命窃失/凋零/束缚并自身回血；穿透伤害无视护甲与一切减伤（按混沌规则结算）。掉混沌种子、暗金属、窃命者之骨——消散后留在地面的概念残渣。"
+    },
+    {
+      "type": "text",
+      "title": "窃命者",
+      "text": "3D 模型预览需安装对应 BOSS 模组后才会显示。",
+      "entity": "born_in_chaos_v1:lifestealer_trueform"
+    }
+  ]
+}

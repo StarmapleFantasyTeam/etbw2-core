@@ -1,0 +1,16 @@
+{
+ "name": "掠风聚晶 · 暗影冲撞",
+ "icon": "minecraft:feather",
+ "category": "etbw2:equipment",
+ "pages": [
+  {
+   "type": "text",
+   "text": "etbw2:focus_wind_steal。基础形态：化为暗影疾跑 Buff，持续 10 秒，疾跑碰撞造成 4 点伤害；过载形态：持续 20 秒，碰撞伤害提升至 8 点，并附加 5 秒暗影腐蚀 I。\n对应巨魔大招「殛蚀冲撞」的玩家侧版本；激活/结束有专门提示语。"
+  },
+  {
+   "type": "text",
+   "text": "物品预览需安装对应组件后才会显示：etbw2:focus_wind_steal（Goety 联动物品，需安装 Goety 后注册）。未安装时以此文字条目代替。",
+   "item": "etbw2:focus_wind_steal"
+  }
+ ]
+}

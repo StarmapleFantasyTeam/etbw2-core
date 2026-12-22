@@ -1,0 +1,17 @@
+{
+  "name": "小丑殭屍",
+  "icon": "minecraft:rotten_flesh",
+  "category": "etbw2:monsters",
+  "pages": [
+    {
+      "type": "text",
+      "text": "『生於混沌』的殭屍變種。像普通殭屍近戰，但每隔一段時間攻擊附加『毒酒』負面效果。\n會投毒酒藥水讓你眩暈，自己也會飲振奮藥水提升戰力。掉落毒酒、毒匕首等。"
+    },
+    {
+      "type": "text",
+      "title": "小丑殭屍",
+      "text": "3D 模型預覽需安裝對應 BOSS 模組後才會顯示。",
+      "entity": "born_in_chaos_v1:zombie_clown"
+    }
+  ]
+}

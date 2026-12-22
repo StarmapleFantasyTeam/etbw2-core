@@ -1,0 +1,16 @@
+{
+  "name": "暗影魔能核心",
+  "icon": "minecraft:heart_of_the_sea",
+  "category": "etbw2:relics",
+  "pages": [
+    {
+      "type": "text",
+      "text": "etbw2:shadow_magic_core（渊影魔能核心），带能量条 tooltip「渊影魔能：%s/%s」。\n是暗影储存器内的能量来源：仪式需在祭坛5格内放置暗影储存器并存入魔能核心，否则提示「没有可吸收的暗影能量来源」／「暗影储存器内没有渊影魔能核心」；能量不足时按剩余点数逐点校验。\n与渊影魔魂同属「渊影」命名族，是召唤仪式步骤②校验通过后驱动5秒降临演出的能量本体。"
+    },
+    {
+      "type": "spotlight",
+      "item": "etbw2:shadow_magic_core",
+      "title": true
+    }
+  ]
+}

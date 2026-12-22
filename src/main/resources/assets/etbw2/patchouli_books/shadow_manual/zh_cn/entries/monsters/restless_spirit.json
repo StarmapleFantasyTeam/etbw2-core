@@ -1,0 +1,17 @@
+{
+  "name": "不安之灵",
+  "icon": "minecraft:soul_sand",
+  "category": "etbw2:monsters",
+  "pages": [
+    {
+      "type": "text",
+      "text": "『生于混沌』的灵体，游荡于暗影之中，带来不安的低语与骚扰。"
+    },
+    {
+      "type": "text",
+      "title": "不安之灵",
+      "text": "3D 模型预览需安装对应 BOSS 模组后才会显示。",
+      "entity": "born_in_chaos_v1:restless_spirit"
+    }
+  ]
+}

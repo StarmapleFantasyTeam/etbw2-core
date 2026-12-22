@@ -1,0 +1,17 @@
+{
+  "name": "Chaos Spawner",
+  "icon": "minecraft:spawner",
+  "category": "etbw2:monsters",
+  "pages": [
+    {
+      "type": "text",
+      "text": "A shielded boss of Chapter II's Deep Dark — an ancient torture-engine, unrelated to both shadow and chaos."
+    },
+    {
+      "type": "text",
+      "title": "Chaos Spawner",
+      "text": "3D モデルプレビューは対応する BOSS MOD の導入後に表示されます。",
+      "entity": "dungeonnowloading:chaos_spawner"
+    }
+  ]
+}

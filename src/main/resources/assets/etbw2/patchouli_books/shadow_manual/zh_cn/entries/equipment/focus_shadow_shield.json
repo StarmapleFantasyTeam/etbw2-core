@@ -1,0 +1,16 @@
+{
+ "name": "影盾聚晶 · 暗影护盾",
+ "icon": "minecraft:shield",
+ "category": "etbw2:equipment",
+ "pages": [
+  {
+   "type": "text",
+   "text": "etbw2:focus_shadow_shield。基础形态：生成 1.5 倍模型半径的球形护盾，持续 10 秒，受击反击造成 4 点伤害并弱击退敌人；过载形态：持续 20 秒，受击反击改为施加 5 秒暗影腐蚀 II 并将敌人强力击退。\n护盾激活/消散均有提示，是应付高频近战压制的防御型聚晶。"
+  },
+  {
+   "type": "text",
+   "text": "物品预览需安装对应组件后才会显示：etbw2:focus_shadow_shield（Goety 联动物品，需安装 Goety 后注册）。未安装时以此文字条目代替。",
+   "item": "etbw2:focus_shadow_shield"
+  }
+ ]
+}

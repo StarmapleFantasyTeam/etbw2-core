@@ -1,0 +1,31 @@
+# cg_hyde / lzh / dialogue / main.sfst — 2.2.6 全量 SFST 转换（1:1 格式等价）
+# 每块第一行 = 字幕样式名（SFST typeOverride），第二行 = 时间轴，其后为台词正文
+# 与同名 .srt 的台词 / 时间轴完全一致；由 build_sfst_all.py 生成，请勿手工编辑
+etbw2_narrative_dialogue
+00:00:09,000 --> 00:00:11,000
+§3§o影未至此。吾市如故。
+
+etbw2_narrative_dialogue
+00:00:14,000 --> 00:00:16,500
+§3§o哦，彼處乎。且聽吾一言。
+
+etbw2_narrative_dialogue
+00:00:17,000 --> 00:00:22,500
+§3§o彼林為血霧所據——霧聚人形，附於一騎。
+
+etbw2_narrative_dialogue
+00:00:24,500 --> 00:00:26,000
+§3§o毋急問此。路惟一言。
+
+etbw2_narrative_dialogue
+00:00:26,000 --> 00:00:31,500
+§3§o欲往彼處，先誅外島終界之衛，取血鑰；又謁奧術領主，取末枚之目。
+
+etbw2_narrative_dialogue
+00:00:33,500 --> 00:00:36,000
+§3§o無既而。彼不問來路，惟驗其力。
+
+etbw2_narrative_dialogue
+00:00:36,000 --> 00:00:40,000
+§3§o餘路自行。勉之，尋光之勇士！
+

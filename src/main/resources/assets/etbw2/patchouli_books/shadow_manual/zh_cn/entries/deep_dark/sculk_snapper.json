@@ -1,0 +1,17 @@
+{
+  "name": "幽匿啃啮兽",
+  "icon": "minecraft:bone",
+  "category": "etbw2:deep_dark",
+  "pages": [
+    {
+      "type": "text",
+      "text": "幽邃黑暗的怪物，实体 deeperdarker:sculk_snapper，生成于幽匿微光体团簇附近。\n嗅到玩家后潜入地下，接近后冒出攻击，攻击力3。可用附魔下界合金胸甲驯服，驯服后一段时间内吐出附魔书。"
+    },
+    {
+      "type": "text",
+      "title": "幽匿啃啮兽",
+      "text": "3D 模型预览需安装对应 BOSS 模组后才会显示。",
+      "entity": "deeperdarker:sculk_snapper"
+    }
+  ]
+}

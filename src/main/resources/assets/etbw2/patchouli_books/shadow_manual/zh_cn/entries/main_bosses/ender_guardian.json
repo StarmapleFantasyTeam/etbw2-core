@@ -1,0 +1,17 @@
+{
+  "name": "末影守卫",
+  "icon": "minecraft:ender_eye",
+  "category": "etbw2:main_bosses",
+  "pages": [
+    {
+      "type": "text",
+      "text": "挑战顺序第八位BOSS，来源灾变（Cataclysm），末地的最后壁垒。其身世故事已收录至《末影守卫·故事档案》——击败后解锁查阅。\n\n本页保留战斗机制与外观信息。"
+    },
+    {
+      "type": "text",
+      "title": "末影守卫",
+      "text": "3D 模型预览需安装对应 BOSS 模组后才会显示。",
+      "entity": "cataclysm:ender_guardian"
+    }
+  ]
+}

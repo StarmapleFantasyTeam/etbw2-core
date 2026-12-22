@@ -1,0 +1,17 @@
+{
+  "name": "Diamond Termite",
+  "icon": "minecraft:diamond",
+  "category": "etbw2:monsters",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Burrows into infected diamond ore, slowly corrupting the world's diamond veins."
+    },
+    {
+      "type": "text",
+      "title": "Diamond Termite",
+      "text": "3D モデルプレビューは対応する BOSS MOD の導入後に表示されます。",
+      "entity": "born_in_chaos_v1:diamond_termite"
+    }
+  ]
+}

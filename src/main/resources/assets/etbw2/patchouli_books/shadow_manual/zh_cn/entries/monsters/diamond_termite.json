@@ -1,0 +1,17 @@
+{
+  "name": "钻石甲虫",
+  "icon": "minecraft:diamond",
+  "category": "etbw2:monsters",
+  "pages": [
+    {
+      "type": "text",
+      "text": "『生于混沌』的怪物。破坏被感染的钻石矿石后生成。\n个体小、难分辨，凭惊人繁殖速度感染了世界中大量钻石矿藏，击杀掉钻石碎片。"
+    },
+    {
+      "type": "text",
+      "title": "钻石甲虫",
+      "text": "3D 模型预览需安装对应 BOSS 模组后才会显示。",
+      "entity": "born_in_chaos_v1:diamond_termite"
+    }
+  ]
+}

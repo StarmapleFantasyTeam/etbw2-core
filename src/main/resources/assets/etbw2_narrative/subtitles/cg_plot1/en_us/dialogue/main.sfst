@@ -1,0 +1,95 @@
+# cg_plot1 / en_us / dialogue / main.sfst — 2.2.6 全量 SFST 转换（1:1 格式等价）
+# 每块第一行 = 字幕样式名（SFST typeOverride），第二行 = 时间轴，其后为台词正文
+# 与同名 .srt 的台词 / 时间轴完全一致；由 build_sfst_all.py 生成，请勿手工编辑
+etbw2_narrative_dialogue
+00:00:02,000 --> 00:00:08,330
+Light-seeker, thank you for ending my torment...
+
+etbw2_narrative_dialogue
+00:00:08,330 --> 00:00:16,303
+ This calamity flows from the Shadow Forest, linked to the Overworld.
+
+etbw2_narrative_dialogue
+00:00:16,303 --> 00:00:22,353
+ Five hundred years past, this land was a paradise.
+
+etbw2_narrative_dialogue
+00:00:22,353 --> 00:00:26,693
+Then came the Abyssal Shadow Troll.
+
+etbw2_narrative_dialogue
+00:00:26,693 --> 00:00:35,521
+ It bled darkness into the soil, twisting this haven into a barren wasteland.
+
+etbw2_narrative_dialogue
+00:00:35,521 --> 00:00:40,502
+ We now know it only as the Shadow Troll.
+
+etbw2_narrative_dialogue
+00:00:40,502 --> 00:00:56,808
+When you felled the Solar Titan of the Celestial Realm, the surge of wild shadow-energy corrupted me, and warped countless creatures beyond repair.
+
+etbw2_narrative_dialogue
+00:00:56,808 --> 00:01:02,965
+Most disturbing is its ability to tear the very sky.
+
+etbw2_narrative_dialogue
+00:01:02,965 --> 00:01:17,882
+ When the "Shadow Sun" rises, it replaces the true sun; day turns to night, and all life struggles under a false eternity of darkness.
+
+etbw2_narrative_dialogue
+00:01:17,882 --> 00:01:22,330
+No one can predict its next arrival.
+
+etbw2_narrative_dialogue
+00:01:22,330 --> 00:01:35,324
+ Yet every time it emerges, the villagers will be corrupted by the shadows and gradually turn into shadow villagers.
+
+etbw2_narrative_dialogue
+00:01:35,324 --> 00:01:46,288
+These wretches will not harm their own kind, but they turn viciously on other peaceful creatures.
+
+etbw2_narrative_dialogue
+00:01:46,288 --> 00:01:54,368
+ They can only be saved by being fed a Blue Apple once the event ends.
+
+etbw2_narrative_dialogue
+00:01:54,368 --> 00:02:10,354
+Beware: During the "Shadow Sun," they are utterly unable to swallow the Blue Apple, leaving them helpless as the curse consumes them completely.
+
+etbw2_narrative_dialogue
+00:02:10,354 --> 00:02:16,724
+ Only after the false night ends can redemption begin.
+
+etbw2_narrative_dialogue
+00:02:16,724 --> 00:02:23,949
+To halt the dark, find the Shadow Stone to unlock the gateway.
+
+etbw2_narrative_dialogue
+00:02:23,949 --> 00:02:35,234
+ Strike down the Wither Skeleton Commander guarding the threshold, and cross into the Shadow Forest.
+
+etbw2_narrative_dialogue
+00:02:35,234 --> 00:02:38,826
+Venture deep into the woods.
+
+etbw2_narrative_dialogue
+00:02:38,826 --> 00:02:41,885
+ Forge the Shadow Star.
+
+etbw2_narrative_dialogue
+00:02:41,885 --> 00:02:50,779
+ Summon and destroy the Abyssal Shadow Troll to save this dying world...
+
+etbw2_narrative_dialogue
+00:02:50,779 --> 00:02:57,684
+Beware—shadow magic now festers within the Cataclysm Rifts.
+
+etbw2_narrative_dialogue
+00:02:57,684 --> 00:03:06,097
+ In the Lush Caves, monstrous crabs clad in violet shells lie in wait!
+
+etbw2_narrative_dialogue
+00:03:06,097 --> 00:03:12,000
+May fortune favor you, brave light-seeker...
+

@@ -1,0 +1,17 @@
+{
+  "name": "Shadow Walker",
+  "icon": "minecraft:ender_pearl",
+  "category": "etbw2:shadow_kin",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Walked into shadow by choice, kept his will — the only truly free shadow being, narrator of plot2/plot3."
+    },
+    {
+      "type": "text",
+      "title": "Shadow Walker",
+      "text": "3D モデルプレビューは対応する BOSS MOD の導入後に表示されます。",
+      "entity": "shadowlands:shadow_walker"
+    }
+  ]
+}

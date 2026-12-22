@@ -1,0 +1,16 @@
+{
+  "name": "Shadow Energy Field",
+  "icon": "minecraft:echo_shard",
+  "category": "etbw2:relics",
+  "pages": [
+    {
+      "type": "text",
+      "text": "A one-use charge that permanently wakes the Abyssal Altar — step one of the summoning rite."
+    },
+    {
+      "type": "spotlight",
+      "item": "etbw2:shadow_energy_field",
+      "title": true
+    }
+  ]
+}

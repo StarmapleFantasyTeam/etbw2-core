@@ -1,0 +1,16 @@
+{
+  "name": "Shadow Crystal",
+  "icon": "minecraft:amethyst_shard",
+  "category": "etbw2:relics",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Used on an anvil to repair a depleted Shadow Amulet."
+    },
+    {
+      "type": "spotlight",
+      "item": "etbw2:shadow_crystal",
+      "title": true
+    }
+  ]
+}

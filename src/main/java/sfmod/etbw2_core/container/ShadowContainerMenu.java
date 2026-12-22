@@ -8,11 +8,11 @@ import net.minecraft.world.inventory.AbstractContainerMenu;
 import net.minecraft.world.inventory.Slot;
 import net.minecraft.world.item.ItemStack;
 import sfmod.etbw2_core.init.ModMenuTypes;
-import sfmod.etbw2_core.item.ShadowEnergyFieldItem;
+import sfmod.etbw2_core.item.ShadowMagicCoreItem;
 
 /**
  * 暗影储存器 GUI 菜单
- * 仅1个槽位，只接受 ShadowEnergyFieldItem。
+ * 仅 1 个槽位，只接受「渊影魔能核心」（{@link ShadowMagicCoreItem}，V2.1.0 起接替暗影能量场供能）。
  */
 public class ShadowContainerMenu extends AbstractContainerMenu {
 
@@ -27,11 +27,11 @@ public class ShadowContainerMenu extends AbstractContainerMenu {
         this.container = container;
         container.startOpen(playerInv.player);
 
-        // 暗影能量场槽位 (x=80, y=35)
+        // 渊影魔能核心槽位 (x=80, y=35)
         this.addSlot(new Slot(container, 0, 80, 35) {
             @Override
             public boolean mayPlace(ItemStack stack) {
-                return stack.getItem() instanceof ShadowEnergyFieldItem;
+                return stack.getItem() instanceof ShadowMagicCoreItem;
             }
 
             @Override
@@ -64,7 +64,7 @@ public class ShadowContainerMenu extends AbstractContainerMenu {
                 if (!this.moveItemStackTo(stack, 1, 37, true)) return ItemStack.EMPTY;
             } else {
                 // 从玩家物品栏移到祭坛槽位
-                if (stack.getItem() instanceof ShadowEnergyFieldItem) {
+                if (stack.getItem() instanceof ShadowMagicCoreItem) {
                     if (!this.moveItemStackTo(stack, 0, 1, false)) return ItemStack.EMPTY;
                 } else {
                     return ItemStack.EMPTY;

@@ -1,0 +1,17 @@
+{
+ "name": "Amulet of the Lightseeker (Curios Slot)",
+ "icon": "minecraft:amethyst_shard",
+ "category": "etbw2:equipment",
+ "pages": [
+  {
+   "type": "text",
+   "text": "A single Curios slot added by etbw2-curios 1.1.4 holding the two amulets; active in Shadowlands and the End."
+  },
+  {
+   "type": "text",
+   "text": "Item preview requires the related component: etbw2:shadow_amulet (Curios integration item, requires the etbw2-curios addon). This text page is shown instead.",
+   "item": "etbw2:shadow_amulet"
+  }
+ ],
+ "flag": "mod:etbw2"
+}

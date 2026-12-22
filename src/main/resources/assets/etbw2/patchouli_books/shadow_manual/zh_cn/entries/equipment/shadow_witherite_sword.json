@@ -1,0 +1,16 @@
+{
+  "name": "暗影凋灵剑",
+  "icon": "minecraft:netherite_sword",
+  "category": "etbw2:equipment",
+  "pages": [
+    {
+      "type": "text",
+      "text": "etbw2:shadow_witherite_sword，由强化暗影金属 + 暗影凋零晶 + 暗影棒合成。\n战斗定位：渊影球追击的「武器切换强制器」——用别的武器打输出更高，但渊影球必须切回暗影凋灵剑拦，否则必吃暗影腐蚀。\n效果：全套暗影甲壳 + 手持凋灵剑攻击任意生物 → 回造成伤害的一半，给目标附 10s 腐蚀 I，并补 2 点耐久（拦截回血不补耐久）。"
+    },
+    {
+      "type": "spotlight",
+      "item": "etbw2:shadow_witherite_sword",
+      "title": true
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Shadow Purifier",
+  "icon": "minecraft:beacon",
+  "category": "etbw2:relics",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Place the Shadow Soul here to cleanse every shadow curse and let the world see light again."
+    },
+    {
+      "type": "spotlight",
+      "item": "etbw2:shadow_purifier",
+      "title": true
+    }
+  ]
+}

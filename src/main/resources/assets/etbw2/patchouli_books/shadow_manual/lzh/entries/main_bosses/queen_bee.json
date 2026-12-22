@@ -1,0 +1,21 @@
+{
+  "name": "蜂后",
+  "icon": "minecraft:honeycomb",
+  "category": "etbw2:main_bosses",
+  "pages": [
+    {
+      "type": "text",
+      "text": "暗影林中之獸。其身世之章錄於《蜂后·事紀》——既誅，方得啟覽。此頁惟存戰法與所賜之要。"
+    },
+    {
+      "type": "text",
+      "text": "機制：100血，近戰施加15秒反胃+中毒Ⅰ，生成大範圍藥水雲施加7秒中毒Ⅱ；身邊無蜜蜂時召喚3只蜜蜂；掉蜜蜂觸角（裝備後永不激怒蜜蜂）。"
+    },
+    {
+      "type": "text",
+      "title": "蜂后",
+      "text": "三維模型之預覽，須安置對應 BOSS 模組方得顯。",
+      "entity": "queen_bee:queen_bee"
+    }
+  ]
+}

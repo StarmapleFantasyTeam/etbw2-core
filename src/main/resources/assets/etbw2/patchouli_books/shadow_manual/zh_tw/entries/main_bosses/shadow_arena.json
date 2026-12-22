@@ -1,0 +1,16 @@
+{
+  "name": "暗影競技場",
+  "icon": "minecraft:crying_obsidian",
+  "category": "etbw2:main_bosses",
+  "pages": [
+    {
+      "type": "text",
+      "text": "核心模組 etbw2 2.1.0 自帶結構 etbw2:shadow_arena（structures/shadow_arena.nbt），語言檔案標為「[探光2自制] 暗影競技場（Shadow Arena）」。99×99 正方形場地，以中心淵影祭壇為基準判定參戰與脫戰。\n降臨演出：儀式校驗透過後 5 秒空間扭曲 + 專屬 BGM「終末之淵」→ 降臨爆炸 → 生成 BOSS（演出期間無敵）。失敗會逐項提示：錯誤維度、無儲存器、無魔能核心、能量不足、淵影之星儲能不足。\n場地三件套：淵影祭壇（兩步式召喚）、暗影儲存器（5 格內供能）、暗影淨化器（終局淨化淵影魔魂）；結構由 has_structure 生物群系標籤控制自然生成。"
+    },
+    {
+      "type": "spotlight",
+      "item": "etbw2:shadow_altar",
+      "title": true
+    }
+  ]
+}

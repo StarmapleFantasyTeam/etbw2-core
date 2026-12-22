@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "etbw2:shadow_amulet",
+    {
+      "id": "etbw2:nightmare_amulet",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "The Vizier",
+  "icon": "minecraft:netherite_scrap",
+  "category": "etbw2:monsters",
+  "pages": [
+    {
+      "type": "text",
+      "text": "A 300-HP Goety boss that endlessly spawns wrathlings on every hit; half-HP summons the Viceroy's Shades."
+    },
+    {
+      "type": "text",
+      "title": "The Vizier",
+      "text": "3D model preview requires the corresponding boss mod to be installed.",
+      "entity": "goety:vizier"
+    }
+  ]
+}

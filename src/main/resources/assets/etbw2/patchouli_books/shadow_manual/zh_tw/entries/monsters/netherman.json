@@ -1,0 +1,17 @@
+{
+  "name": "下界人（Netherman）",
+  "icon": "minecraft:netherite_sword",
+  "category": "etbw2:monsters",
+  "pages": [
+    {
+      "type": "text",
+      "text": "騎士任務的BOSS，450點血，共三階段，各階段有冰凍攻擊、熔岩瞬移等獨特能力。\n用光輝精華右鍵裝滿精華的大聖盃召喚。（介紹尚在完善中）"
+    },
+    {
+      "type": "text",
+      "title": "下界人（Netherman）",
+      "text": "3D 模型預覽需安裝對應 BOSS 模組後才會顯示。",
+      "entity": "knightquest:netherman"
+    }
+  ]
+}

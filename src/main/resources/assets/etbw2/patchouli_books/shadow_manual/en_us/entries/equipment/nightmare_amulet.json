@@ -1,0 +1,17 @@
+{
+ "name": "Nightmare Amulet",
+ "icon": "minecraft:phantom_membrane",
+ "category": "etbw2:equipment",
+ "pages": [
+  {
+   "type": "text",
+   "text": "A conditional Curios amulet blocking Gaze of Terror and Mana Drain from Nightmare Stalkers; only registered when Born in Chaos is present."
+  },
+  {
+   "type": "text",
+   "text": "Item preview requires the related component: etbw2:nightmare_amulet (Curios integration item, requires the etbw2-curios addon). This text page is shown instead.",
+   "item": "etbw2:nightmare_amulet"
+  }
+ ],
+ "flag": "mod:etbw2"
+}

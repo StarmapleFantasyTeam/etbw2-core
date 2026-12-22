@@ -1,0 +1,100 @@
+{
+  "doom_star_battle_music": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "etbw2:music/boss_fight/doom_star_battle_music",
+        "stream": true
+      }
+    ]
+  },
+  "spore_king_battle_music": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "etbw2:music/boss_fight/spore_king_battle_music",
+        "stream": true
+      }
+    ]
+  },
+  "otherside_dimension_music": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "etbw2:music/environment/otherside_dimension_music",
+        "stream": true
+      }
+    ]
+  },
+  "arcanmira_dimension_music": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "etbw2:music/environment/arcanmira_dimension_music",
+        "stream": true
+      }
+    ]
+  },
+  "chapter1_theme_song_cn": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "etbw2:music/cg_music/chapter1_theme_song_cn",
+        "stream": true
+      }
+    ]
+  },
+  "chapter1_theme_song_en": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "etbw2:music/cg_music/chapter1_theme_song_en",
+        "stream": true
+      }
+    ]
+  },
+  "plot1_theme_song": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "etbw2:music/cg_music/plot1_theme_song",
+        "stream": false
+      }
+    ]
+  },
+  "plot2_theme_song": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "etbw2:music/cg_music/plot2_theme_song",
+        "stream": true
+      }
+    ]
+  },
+  "plot4_mechanical_damage": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "etbw2_narrative:plot4_mechanical_damage"
+      }
+    ]
+  },
+  "ed_theme_cn": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "etbw2:music/cg_music/ed_theme_cn",
+        "stream": true
+      }
+    ]
+  },
+  "ed_theme_en": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "etbw2:music/cg_music/ed_theme_en",
+        "stream": true
+      }
+    ]
+  }
+}

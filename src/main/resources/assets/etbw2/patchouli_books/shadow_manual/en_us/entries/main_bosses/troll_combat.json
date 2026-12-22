@@ -1,0 +1,16 @@
+{
+  "name": "Final Battle: Phases & Arena",
+  "icon": "minecraft:nether_star",
+  "category": "etbw2:main_bosses",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Raw etbw2 2.1.0 config defaults: 2600 HP, half-health Phase Two, 28.57% flat reduction, a 99x99 arena, 15s skill rotation."
+    },
+    {
+      "type": "spotlight",
+      "item": "minecraft:nether_star",
+      "title": true
+    }
+  ]
+}

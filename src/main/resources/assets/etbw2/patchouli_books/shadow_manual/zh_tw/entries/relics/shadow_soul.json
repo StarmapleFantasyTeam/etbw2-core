@@ -1,0 +1,16 @@
+{
+  "name": "淵影魔魂",
+  "icon": "minecraft:ghast_tear",
+  "category": "etbw2:relics",
+  "pages": [
+    {
+      "type": "text",
+      "text": "etbw2:shadow_soul（KubeJS 側舊譯「黯蝕魔魂」，etbw2:shadow_demon_soul）。擊敗淵影·黯噬巨魔後掉落。\n將它放入暗影淨化器，就能淨化一切暗影詛咒、改變這個世界——在核心模組裡 BOSS 可被擊敗並掉落這顆魔魂，但真正讓暗影褪去的是這一步「淨化消解」：魔魂散盡，世界重獲光明。\n巨魔死後「淵影餘燼未滅，終末必再歸來」，暗示這顆魔魂只是本輪災難的殘響。"
+    },
+    {
+      "type": "spotlight",
+      "item": "etbw2:shadow_soul",
+      "title": true
+    }
+  ]
+}

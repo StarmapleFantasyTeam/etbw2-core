@@ -1,0 +1,17 @@
+{
+  "name": "海德（Serene Hyde）",
+  "icon": "minecraft:amethyst_shard",
+  "category": "etbw2:shadow_kin",
+  "pages": [
+    {
+      "type": "text",
+      "text": "奥术秘境（Arcanmira）的村庄原住民NPC，实体 arcanmira:serene_hyde。全游戏唯一完全未被暗影腐蚀者（海德人种群中唯一中立变种）。\n面容正常，外观怪异只是「那个维度的人类长这样」，并非腐蚀后的变异。右键交互触发渐进式9段对话（深青斜体），提供完整关键路径情报，是绝望叙事中遇到的第一缕「正常的光」。\n他不告诉你「怎么活」，只告诉你「路在哪」——暗影侵蚀下的「对照组」：所有村民都被腐蚀了，只有他没有。"
+    },
+    {
+      "type": "text",
+      "title": "海德（Serene Hyde）",
+      "text": "3D 模型预览需安装对应 BOSS 模组后才会显示。",
+      "entity": "arcanmira:serene_hyde"
+    }
+  ]
+}

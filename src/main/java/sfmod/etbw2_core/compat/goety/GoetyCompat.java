@@ -50,7 +50,7 @@ public class GoetyCompat {
      * 仅 Goety 已加载时由 ShadowLoom 构造器调用。
      */
     public static void init(IEventBus modBus, IEventBus forgeBus) {
-        ShadowLoom.LOGGER.info("Shadow Loom + Goety 联动已激活");
+        ShadowLoom.LOGGER.info("Shadow Cataclysm + Goety 联动已激活");
         ITEMS.register(modBus);
         forgeBus.register(new GoetySpellEvents());
     }

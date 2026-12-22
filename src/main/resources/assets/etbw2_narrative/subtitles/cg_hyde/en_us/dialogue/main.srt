@@ -1,0 +1,28 @@
+1
+00:00:09,000 --> 00:00:11,000
+§3§oThe shadow never came this way. I keep my shop, same as always.
+
+2
+00:00:14,000 --> 00:00:16,500
+§3§oAh, that place. Hear me out first.
+
+3
+00:00:17,000 --> 00:00:22,500
+§3§oThat forest is taken by the blood-mist — it gathered into a shape, and settled on a knight.
+
+4
+00:00:24,500 --> 00:00:26,000
+§3§oDon't ask about that yet. I'll say the road once.
+
+5
+00:00:26,000 --> 00:00:31,500
+§3§oTo get there, first defeat the End Guardian on the outer islands and take the Blood Key; before that, you must find the Arcane Overlord for the last eye.
+
+6
+00:00:33,500 --> 00:00:36,000
+§3§oThere is no "and then". He asks no names. Only how strong you are.
+
+7
+00:00:36,000 --> 00:00:40,000
+§3§oThe rest of the road is yours. Good luck, light-seeking warrior!
+

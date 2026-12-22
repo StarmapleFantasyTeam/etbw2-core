@@ -3,6 +3,8 @@ plugins {
     id 'idea'
     id 'net.minecraftforge.gradle' version '[6.0.16,6.2)'
     id 'org.parchmentmc.librarian.forgegradle' version '1.+'
+    // 2.3.0：合并 narrative 源码所需——mixin DSL + refmap 生成（叙事的 16 个 mixin 靠它编译）
+    id 'org.spongepowered.mixin' version '0.7.38'
 }
 
 group = mod_group
@@ -37,9 +39,29 @@ dependencies {
     minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
     implementation fg.deobf("software.bernie.geckolib:geckolib-forge-${minecraft_version}:${geckolib_version}")
     // Goety 可选依赖（仅编译期，IFocus 接口）
-    compileOnly files('d:/pcl/.minecraft/versions/etbw2-pre48/mods/goety-2.5.54.0.jar')
+    compileOnly files('libs/goety-2.5.54.0.jar')
+    // FTB Quests 可选依赖（仅编译期，任务完成解锁 BOSS 召唤）
+    compileOnly files('libs/ftb-quests-forge-2001.4.18.jar')
     // Armors API — 护甲套装识别
     implementation files('libs/armors_api-1.0.0.jar')
+    // Curios API — 仅编译期，用于读取暗影护身符等级（运行时由 curios-forge 提供）
+    compileOnly files('libs/curios-forge-5.14.1.jar')
+    // AttributeFix — 解除原版属性上限（MAX_HEALTH 1024）；仅运行期依赖，无编译期 API 引用
+    compileOnly files('libs/AttributeFix-Forge-1.20.1-21.0.5.jar')
+    // Born in Chaos — born_in_chaos_v1:dark_vortex 召唤物；仅运行期依赖，按注册名查询
+    compileOnly files('libs/born_in_chaos_[Forge]1.20.1_1.7.5.jar')
+
+    // ===== 2.3.0 合并 narrative 源码所需依赖 =====
+    // Mixin 注解处理器（校验注入点 + 生成 refmap）；Forge 运行时自带 Mixin 核心，仅编译期
+    annotationProcessor 'org.spongepowered:mixin:0.8.5:processor'
+    // narrative 的编译期可选依赖：字幕后端 / BOSS 台词 / Jade / Oculus（都不打进 jar）
+    compileOnly fileTree(dir: 'libs', include: ['cinematic_subtitles-*.jar', 'etbw2-boss-dialogs-*.jar', 'Jade-*.jar', 'oculus.jar'])
+    annotationProcessor fileTree(dir: 'libs', include: ['cinematic_subtitles-*.jar', 'etbw2-boss-dialogs-*.jar', 'Jade-*.jar', 'oculus.jar'])
+}
+
+// 2.3.0：narrative mixin refmap —— narrative 的 @At/@Redirect 用 official 名，reobf 时映射为 SRG
+mixin {
+    add sourceSets.main, 'etbw2_narrative.refmap.json'
 }
 
 tasks.named('jar', Jar).configure {
@@ -51,7 +73,10 @@ tasks.named('jar', Jar).configure {
             'Implementation-Title'    : mod_name,
             'Implementation-Version'  : mod_version,
             'Implementation-Vendor'   : mod_authors,
-            'Implementation-Timestamp': new Date().format("yyyy-MM-dd'T'HH:mm:ssZ")
+            'Implementation-Timestamp': new Date().format("yyyy-MM-dd'T'HH:mm:ssZ"),
+            // 2.3.0：一个 jar 两个 modid——narrative 的 mixin 配置靠 manifest 注册
+            // （Forge 1.20.1 的 mods.toml 不支持 [[mixins]]，缺此项 mixin 会静默失效）
+            'MixinConfigs'            : 'etbw2_narrative.mixins.json'
         ])
     }
 }
@@ -59,6 +84,23 @@ tasks.named('jar', Jar).configure {
 tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
 
 processResources {
+    // 强制 UTF-8 读写，避免默认平台字符集（GBK）破坏 mods.toml 内的中文注释/描述
+    filteringCharset = 'UTF-8'
+    // 声明输入：否则只改 gradle.properties（如 mod_version）时本任务命中 UP-TO-DATE 缓存，
+    // 出现「jar 文件名已是新版本、内部 mods.toml 仍是旧版本」的不一致
+    inputs.properties([
+            mod_id                 : mod_id,
+            mod_name               : mod_name,
+            mod_license            : mod_license,
+            mod_version            : mod_version,
+            mod_authors            : mod_authors,
+            mod_description        : mod_description,
+            minecraft_version      : minecraft_version,
+            minecraft_version_range: minecraft_version_range,
+            forge_version          : forge_version,
+            forge_version_range    : forge_version_range,
+            loader_version_range   : loader_version_range
+    ])
     filesMatching('META-INF/mods.toml') {
         expand project.properties
     }

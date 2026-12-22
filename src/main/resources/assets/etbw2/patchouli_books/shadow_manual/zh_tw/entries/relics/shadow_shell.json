@@ -1,0 +1,16 @@
+{
+  "name": "暗影甲殼",
+  "icon": "minecraft:prismarine_shard",
+  "category": "etbw2:relics",
+  "pages": [
+    {
+      "type": "text",
+      "text": "etbw2:shadow_shell（第三章），由暗影精華 + 紫水晶蟹殼 + 強化暗影金屬合成，一次出 4 個。\n是暗影甲殼套裝（頭盔/胸甲/護腿/靴子）與塔洛特斯防具的基礎材料。全套穿戴後可免疫暗影腐蝕 debuff，是硬扛淵影·黯噬巨魔戰的門檻裝備。"
+    },
+    {
+      "type": "spotlight",
+      "item": "etbw2:shadow_shell",
+      "title": true
+    }
+  ]
+}

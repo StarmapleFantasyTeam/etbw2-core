@@ -1,0 +1,21 @@
+{
+  "name": "咒翼灵骸（Maledictus）",
+  "icon": "minecraft:iron_sword",
+  "category": "etbw2:main_bosses",
+  "pages": [
+    {
+      "type": "text",
+      "text": "寒苦监牢底层的BOSS，焰魔的寒霜镜像。其身世与卷轴剧情已收录至《咒翼灵骸（Maledictus）·故事档案》——击败后解锁查阅。\n\n本页保留多色环读招机制与战斗数据。"
+    },
+    {
+      "type": "text",
+      "text": "机制：单次限伤18点；动态减伤（连续高频输出反而不利）；目标≥38格免疫其伤；右击被诅咒的墓碑召唤，掉咒魂锭。"
+    },
+    {
+      "type": "text",
+      "title": "咒翼灵骸（Maledictus）",
+      "text": "3D 模型预览需安装对应 BOSS 模组后才会显示。",
+      "entity": "cataclysm:maledictus"
+    }
+  ]
+}

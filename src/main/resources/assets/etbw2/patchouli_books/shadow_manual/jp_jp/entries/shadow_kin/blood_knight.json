@@ -1,0 +1,16 @@
+{
+  "name": "Blood Knight",
+  "icon": "minecraft:netherite_sword",
+  "category": "etbw2:shadow_kin",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Infected during the Crimson Spread yet unbroken in will — a guide who turns suffering into directions."
+    },
+    {
+      "type": "spotlight",
+      "item": "minecraft:netherite_sword",
+      "title": true
+    }
+  ]
+}

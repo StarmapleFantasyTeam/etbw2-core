@@ -1,0 +1,17 @@
+{
+  "name": "鑽石甲蟲",
+  "icon": "minecraft:diamond",
+  "category": "etbw2:monsters",
+  "pages": [
+    {
+      "type": "text",
+      "text": "『生於混沌』的怪物。破壞被感染的鑽石礦石後生成。\n個體小、難分辨，憑驚人繁殖速度感染了世界中大量鑽石礦藏，擊殺掉鑽石碎片。"
+    },
+    {
+      "type": "text",
+      "title": "鑽石甲蟲",
+      "text": "3D 模型預覽需安裝對應 BOSS 模組後才會顯示。",
+      "entity": "born_in_chaos_v1:diamond_termite"
+    }
+  ]
+}

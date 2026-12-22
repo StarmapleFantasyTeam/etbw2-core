@@ -9,13 +9,15 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
 import net.minecraftforge.event.entity.living.LivingDeathEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
-import sfmod.etbw2_core.ShadowLoom;
 import sfmod.etbw2_core.config.ModConfigs;
-import sfmod.etbw2_core.item.ShadowEnergyFieldItem;
+import sfmod.etbw2_core.item.ShadowMagicCoreItem;
 
 /**
- * 暗影能量恢复处理器
- * 击杀 shadow_mob 标签的怪物时，背包/手持中的暗影能量场 +2 能量。
+ * 渊影魔能核心 能量恢复处理器。
+ * <p>
+ * 击杀 {@link ModConfigs#ENERGY_REGEN_TAG} 标签的怪物时，玩家手持 / 背包中的「渊影魔能核心」+N 能量。
+ * <p>
+ * V2.1.0 起，能量 NBT 由「暗影能量场」迁移至「渊影魔能核心」，本处理器随之改判核心物品。
  */
 public class ShadowEnergyHandler {
 
@@ -34,22 +36,21 @@ public class ShadowEnergyHandler {
 
         int regen = ModConfigs.ENERGY_REGEN_PER_KILL.get();
         if (regen <= 0) return;
+        int max = ModConfigs.ENERGY_MAX_CAPACITY.get();
 
-        // 检查手持
+        // 检查手持（允许超出上限判定：setEnergy 内部封顶）
         for (var hand : net.minecraft.world.InteractionHand.values()) {
             ItemStack stack = killer.getItemInHand(hand);
-            if (stack.getItem() instanceof ShadowEnergyFieldItem) {
-                ShadowEnergyFieldItem.addEnergy(stack, regen);
+            if (stack.getItem() instanceof ShadowMagicCoreItem) {
+                ShadowMagicCoreItem.addEnergy(stack, regen);
             }
         }
 
         // 检查背包
         for (ItemStack stack : killer.getInventory().items) {
-            if (stack.getItem() instanceof ShadowEnergyFieldItem) {
-                int current = ShadowEnergyFieldItem.getEnergy(stack);
-                if (current < ModConfigs.ENERGY_MAX_CAPACITY.get()) {
-                    ShadowEnergyFieldItem.addEnergy(stack, regen);
-                }
+            if (stack.getItem() instanceof ShadowMagicCoreItem
+                    && ShadowMagicCoreItem.getEnergy(stack) < max) {
+                ShadowMagicCoreItem.addEnergy(stack, regen);
             }
         }
     }

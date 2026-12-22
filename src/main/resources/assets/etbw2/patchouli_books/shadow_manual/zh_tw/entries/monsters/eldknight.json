@@ -1,0 +1,17 @@
+{
+  "name": "埃爾德騎士",
+  "icon": "minecraft:emerald",
+  "category": "etbw2:monsters",
+  "pages": [
+    {
+      "type": "text",
+      "text": "騎士任務的怪物，90點血、12點攻擊。會召喚3個埃爾德炸彈，爆炸帶劇毒效果。"
+    },
+    {
+      "type": "text",
+      "title": "埃爾德騎士",
+      "text": "3D 模型預覽需安裝對應 BOSS 模組後才會顯示。",
+      "entity": "knightquest:eldknight"
+    }
+  ]
+}

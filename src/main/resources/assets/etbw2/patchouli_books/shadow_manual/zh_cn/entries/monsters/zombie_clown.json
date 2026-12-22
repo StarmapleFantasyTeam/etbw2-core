@@ -1,0 +1,17 @@
+{
+  "name": "小丑僵尸",
+  "icon": "minecraft:rotten_flesh",
+  "category": "etbw2:monsters",
+  "pages": [
+    {
+      "type": "text",
+      "text": "『生于混沌』的僵尸变种。像普通僵尸近战，但每隔一段时间攻击附加『毒酒』负面效果。\n会投毒酒药水让你眩晕，自己也会饮振奋药水提升战力。掉落毒酒、毒匕首等。"
+    },
+    {
+      "type": "text",
+      "title": "小丑僵尸",
+      "text": "3D 模型预览需安装对应 BOSS 模组后才会显示。",
+      "entity": "born_in_chaos_v1:zombie_clown"
+    }
+  ]
+}

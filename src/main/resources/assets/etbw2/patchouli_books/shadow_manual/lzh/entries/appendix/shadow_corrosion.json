@@ -1,0 +1,20 @@
+{
+  "name": "暗影腐蝕與暗影傷害",
+  "icon": "minecraft:wither_rose",
+  "category": "etbw2:appendix",
+  "pages": [
+    {
+      "type": "text",
+      "text": "暗影傷害（etbw2:shadow_damnation）：無視常規護甲，只有全套暗影甲殼，或佩戴飾品模組 etbw2-curios 的暗影護身符（tooltip 明確「免疫暗影巨魔的暗影傷害」）才能完全抵禦；沒穿暗影甲的玩家按原始傷害全額吃，並且無法免疫暗影腐蝕 debuff。護符等級影響增益、耐久與「淵影牽引」豁免，不影響這條免疫。\n暗影腐蝕：腐蝕 I 5s、每秒 1 點、移速 -15%；腐蝕 II 8s、每秒 2 點、-20%。兩種來源疊加時時長疊至 10s（按最新時間戳重新整理），傷害不疊，仍為每秒 1 點。\n腐蝕每秒固定造成暗影傷害，喝奶解不掉，只有暗影甲殼全套能免疫 debuff 本身；但技能附帶的暗影傷害只能減免、不能免疫。"
+    },
+    {
+      "type": "text",
+      "text": "生效場景：淵影球命中 / 黯影旋爪命中附腐蝕 I；二階段黯影揮爪（含衝爪連偕）附腐蝕 II。"
+    },
+    {
+      "type": "spotlight",
+      "item": "minecraft:wither_rose",
+      "title": true
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "The Mourner",
+  "icon": "minecraft:wither_rose",
+  "category": "etbw2:main_bosses",
+  "pages": [
+    {
+      "type": "text",
+      "text": "A boss summoned through the Mourner Summoning Rite, from Defiled Lands. Its backstory is collected in \"The Mourner - Story\" - unlocked after defeating it.\n\nThis page keeps combat mechanics and appearance info."
+    },
+    {
+      "type": "text",
+      "title": "The Mourner",
+      "text": "3D model preview requires the corresponding boss mod to be installed.",
+      "entity": "defiledlands:the_mourner"
+    }
+  ]
+}

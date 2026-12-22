@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "etbw2:shadow_arena",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 138,
+    "separation": 67,
+    "salt": 1948723
+  }
+}

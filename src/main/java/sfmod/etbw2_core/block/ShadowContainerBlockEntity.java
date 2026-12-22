@@ -18,11 +18,13 @@ import net.minecraft.world.level.block.state.BlockState;
 import org.jetbrains.annotations.Nullable;
 import sfmod.etbw2_core.container.ShadowContainerMenu;
 import sfmod.etbw2_core.init.ModBlockEntities;
-import sfmod.etbw2_core.item.ShadowEnergyFieldItem;
+import sfmod.etbw2_core.item.ShadowMagicCoreItem;
 
 /**
  * 暗影储存器方块实体
- * 仅1个槽位，只接受暗影能量场。
+ * 仅 1 个槽位，只接受「渊影魔能核心」。
+ * <p>
+ * V2.1.0：能量来源由「暗影能量场」改为「渊影魔能核心」（全部能量 NBT 已迁移至核心）。
  */
 public class ShadowContainerBlockEntity extends BaseContainerBlockEntity implements WorldlyContainer {
 
@@ -84,7 +86,7 @@ public class ShadowContainerBlockEntity extends BaseContainerBlockEntity impleme
 
     @Override
     public boolean canPlaceItem(int slot, ItemStack stack) {
-        return stack.getItem() instanceof ShadowEnergyFieldItem;
+        return stack.getItem() instanceof ShadowMagicCoreItem;
     }
 
     @Override
@@ -150,24 +152,25 @@ public class ShadowContainerBlockEntity extends BaseContainerBlockEntity impleme
 
     // ========== 工具方法 ==========
 
-    /** 获取储存的能量场物品（可能为空） */
+    /** 获取储存的核心物品（可能为空） */
     public ItemStack getEnergyField() {
         return items.get(0);
     }
 
-    /** 放入能量场并消耗能量，返回是否成功 */
+    /** 消耗核心能量以执行仪式，返回是否成功 */
     public boolean tryConsumeRitualEnergy() {
         ItemStack stack = getEnergyField();
-        if (stack.isEmpty() || !(stack.getItem() instanceof ShadowEnergyFieldItem)) return false;
-        if (!ShadowEnergyFieldItem.hasEnoughEnergy(stack)) return false;
-        return ShadowEnergyFieldItem.consumeEnergy(stack, 5);
+        if (stack.isEmpty() || !(stack.getItem() instanceof ShadowMagicCoreItem)) return false;
+        if (!ShadowMagicCoreItem.hasEnoughEnergy(stack)) return false;
+        return ShadowMagicCoreItem.consumeEnergy(stack,
+                sfmod.etbw2_core.config.ModConfigs.ENERGY_RITUAL_COST.get());
     }
 
-    /** 获取当前能量值（0-100） */
+    /** 获取当前能量值（上限由配置决定，默认 100） */
     public int getEnergyAmount() {
         ItemStack stack = getEnergyField();
         if (stack.isEmpty()) return -1; // 无物品
-        return ShadowEnergyFieldItem.getEnergy(stack);
+        return ShadowMagicCoreItem.getEnergy(stack);
     }
 
     public NonNullList<ItemStack> getInventory() {

@@ -1,0 +1,17 @@
+{
+  "name": "Zombie Clown",
+  "icon": "minecraft:rotten_flesh",
+  "category": "etbw2:monsters",
+  "pages": [
+    {
+      "type": "text",
+      "text": "A zombie that spikes its strikes with bad-omen drinks and toasts itself with strength."
+    },
+    {
+      "type": "text",
+      "title": "Zombie Clown",
+      "text": "3D model preview requires the corresponding boss mod to be installed.",
+      "entity": "born_in_chaos_v1:zombie_clown"
+    }
+  ]
+}

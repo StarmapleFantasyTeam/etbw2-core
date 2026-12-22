@@ -1,0 +1,23 @@
+# cg_forest / zh_tw / dialogue / main.sfst — 2.2.6 全量 SFST 转换（1:1 格式等价）
+# 每块第一行 = 字幕样式名（SFST typeOverride），第二行 = 时间轴，其后为台词正文
+# 与同名 .srt 的台词 / 时间轴完全一致；由 build_sfst_all.py 生成，请勿手工编辑
+etbw2_narrative_dialogue_player
+00:00:03,500 --> 00:00:07,500
+這裡就是暗影的源頭嗎？
+
+etbw2_narrative_dialogue_player
+00:00:09,000 --> 00:00:15,500
+原來這座森林已經被暗影腐蝕成了這種鬼樣子——
+
+etbw2_narrative_dialogue_player
+00:00:17,000 --> 00:00:22,500
+我現在要想辦法找到暗影之星召喚巨魔——
+
+etbw2_narrative_dialogue_player
+00:00:24,500 --> 00:00:30,500
+等等——聽說這裡好像有一種叫做§d§l厄星§r的生物。
+
+etbw2_narrative_dialogue_player
+00:00:32,000 --> 00:00:38,000
+§d§l厄星§r，打敗它或許我就能得到暗影之星了。
+

@@ -32,7 +32,7 @@ public class ThrownShadowEnergyField extends ThrowableItemProjectile {
 
     @Override
     protected Item getDefaultItem() {
-        return ModItems.SHADOW_FORCE_FIELD.get();
+        return ModItems.SHADOW_ENERGY_FIELD.get();
     }
 
     @Override

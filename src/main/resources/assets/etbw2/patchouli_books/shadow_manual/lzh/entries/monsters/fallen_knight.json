@@ -1,0 +1,17 @@
+{
+  "name": "墮落騎士",
+  "icon": "minecraft:iron_sword",
+  "category": "etbw2:monsters",
+  "pages": [
+    {
+      "type": "text",
+      "text": "騎士任務的怪物，約35點血、10點攻擊。暗影侵蝕下的墮落武士。"
+    },
+    {
+      "type": "text",
+      "title": "墮落騎士",
+      "text": "三維模型之預覽，須安置對應 BOSS 模組方得顯。",
+      "entity": "knightquest:fallen_knight"
+    }
+  ]
+}

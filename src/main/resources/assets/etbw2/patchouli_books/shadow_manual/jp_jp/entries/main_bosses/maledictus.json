@@ -1,0 +1,17 @@
+{
+  "name": "Maledictus",
+  "icon": "minecraft:iron_sword",
+  "category": "etbw2:main_bosses",
+  "pages": [
+    {
+      "type": "text",
+      "text": "寒苦監獄の底のBOSS、焔魔の霜の鏡。その素性と巻物の筋は《Maledictus・物語》に収録——撃破後に閲覧解除。\n\nこのページは多色輪の読合い機構と戦闘データを残す。"
+    },
+    {
+      "type": "text",
+      "title": "Maledictus",
+      "text": "3D モデルプレビューは対応する BOSS MOD の導入後に表示されます。",
+      "entity": "cataclysm:maledictus"
+    }
+  ]
+}

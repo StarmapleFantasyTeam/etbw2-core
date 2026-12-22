@@ -1,0 +1,17 @@
+{
+  "name": "Door Knight",
+  "icon": "minecraft:iron_ingot",
+  "category": "etbw2:monsters",
+  "pages": [
+    {
+      "type": "text",
+      "text": "A shielded zombie wielding a pitchfork; axes break its guard."
+    },
+    {
+      "type": "text",
+      "title": "Door Knight",
+      "text": "3D モデルプレビューは対応する BOSS MOD の導入後に表示されます。",
+      "entity": "born_in_chaos_v1:door_knight"
+    }
+  ]
+}

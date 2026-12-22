@@ -1,0 +1,16 @@
+{
+  "name": "Shadow Shell",
+  "icon": "minecraft:prismarine_shard",
+  "category": "etbw2:relics",
+  "pages": [
+    {
+      "type": "text",
+      "text": "The plating material of the Shadow Shell armor set; a full set blocks shadow corrosion."
+    },
+    {
+      "type": "spotlight",
+      "item": "etbw2:shadow_shell",
+      "title": true
+    }
+  ]
+}

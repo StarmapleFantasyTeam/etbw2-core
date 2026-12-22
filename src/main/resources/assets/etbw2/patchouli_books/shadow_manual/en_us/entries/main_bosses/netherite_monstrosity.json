@@ -1,0 +1,17 @@
+{
+  "name": "Netherite Monstrosity",
+  "icon": "minecraft:netherite_scrap",
+  "category": "etbw2:main_bosses",
+  "pages": [
+    {
+      "type": "text",
+      "text": "The fifth boss of the main challenge, from Cataclysm. Its backstory is collected in \"Netherite Monstrosity - Story\" - unlocked after defeating it.\n\nThis page keeps combat mechanics and appearance info."
+    },
+    {
+      "type": "text",
+      "title": "Netherite Monstrosity",
+      "text": "3D model preview requires the corresponding boss mod to be installed.",
+      "entity": "cataclysm:netherite_monstrosity"
+    }
+  ]
+}

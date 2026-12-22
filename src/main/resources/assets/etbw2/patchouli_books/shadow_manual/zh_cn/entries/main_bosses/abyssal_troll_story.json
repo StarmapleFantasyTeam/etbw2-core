@@ -1,0 +1,12 @@
+{
+  "name": "渊影·黯噬巨魔·故事档案",
+  "icon": "minecraft:obsidian",
+  "category": "etbw2:main_bosses",
+  "advancement": "etbw2:kill/abyssal_troll",
+  "pages": [
+    {
+      "type": "text",
+      "text": "最终 BOSS（挑战顺序第九位），核心模组 etbw2 自制实体。其身世、真名由来与终局剧情已收录至《渊影·黯噬巨魔·故事档案》——击败它之后解锁查阅。\n\n本页保留技能机制与战斗数据。"
+    }
+  ]
+}

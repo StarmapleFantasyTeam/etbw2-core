@@ -1,0 +1,21 @@
+{
+  "name": "瘟疫少女",
+  "icon": "minecraft:fermented_spider_eye",
+  "category": "etbw2:main_bosses",
+  "pages": [
+    {
+      "type": "text",
+      "text": "征伐之序第二位之獸，出暗影之地。其身世之章錄於《瘟疫少女·事紀》——既誅，方得啟覽。此頁惟存戰法兵數之要。"
+    },
+    {
+      "type": "text",
+      "text": "機制（附屬模組擴充套件5招）：淨化之寂、腐朽安眠、生命汲取、孢子爆破、毒霧瘴陣。單發傷害不高，壓力全在狀態疊加；「生命汲取」是通道型回血，須優先拉開打斷。"
+    },
+    {
+      "type": "text",
+      "title": "瘟疫少女",
+      "text": "三維模型之預覽，須安置對應 BOSS 模組方得顯。",
+      "entity": "shadowlands:plaguemaiden"
+    }
+  ]
+}

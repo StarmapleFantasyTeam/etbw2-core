@@ -1,0 +1,16 @@
+{
+ "name": "绝视聚晶 · 黯魂射线",
+ "icon": "minecraft:ender_eye",
+ "category": "etbw2:equipment",
+ "pages": [
+  {
+   "type": "text",
+   "text": "etbw2:focus_blind_vision。按住右键持续引导，施法期间禁止移动、跳跃及左键操作，但可自由转动视角及使用快捷键；激光方向锁定为释放瞬间朝向。\n基础形态上限 5 秒；过载形态上限 8 秒、改为三束分散光束，每秒消耗 64 灵魂。引导开始/结束有专门提示。\n对应巨魔大招「黯魂射线」——长前摇可预判，释放期间锁死移动与转向，是双刃剑型的高风险聚晶。"
+  },
+  {
+   "type": "text",
+   "text": "物品预览需安装对应组件后才会显示：etbw2:focus_blind_vision（Goety 联动物品，需安装 Goety 后注册）。未安装时以此文字条目代替。",
+   "item": "etbw2:focus_blind_vision"
+  }
+ ]
+}

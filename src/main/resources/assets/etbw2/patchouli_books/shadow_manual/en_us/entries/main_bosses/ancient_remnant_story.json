@@ -1,0 +1,12 @@
+{
+  "name": "Ancient Remnant - Story",
+  "icon": "minecraft:bone",
+  "category": "etbw2:main_bosses",
+  "advancement": "etbw2:kill/ancient_remnant",
+  "pages": [
+    {
+      "type": "text",
+      "text": "The first trial — a desert guardian whose memories were rewritten from 'protect' to 'purge'."
+    }
+  ]
+}

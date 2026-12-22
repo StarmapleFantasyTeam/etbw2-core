@@ -1,0 +1,16 @@
+{
+  "name": "Shadow Essence",
+  "icon": "minecraft:ink_sac",
+  "category": "etbw2:relics",
+  "pages": [
+    {
+      "type": "text",
+      "text": "The base shadow material — for Shadow Shell, Shadow Stick, the Energy Field and Amulet upgrades."
+    },
+    {
+      "type": "spotlight",
+      "item": "etbw2:shadow_essence",
+      "title": true
+    }
+  ]
+}

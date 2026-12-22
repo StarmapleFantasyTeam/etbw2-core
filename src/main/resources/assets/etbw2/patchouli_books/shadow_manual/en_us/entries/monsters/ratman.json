@@ -1,0 +1,17 @@
+{
+  "name": "Ratman",
+  "icon": "minecraft:rabbit_hide",
+  "category": "etbw2:monsters",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Below a health threshold it fires venom arrows or hides in smoke. Drops the Ratman Eye."
+    },
+    {
+      "type": "text",
+      "title": "Ratman",
+      "text": "3D model preview requires the corresponding boss mod to be installed.",
+      "entity": "knightquest:ratman"
+    }
+  ]
+}

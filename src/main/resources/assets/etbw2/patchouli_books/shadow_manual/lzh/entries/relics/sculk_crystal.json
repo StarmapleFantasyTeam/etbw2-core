@@ -1,0 +1,20 @@
+{
+ "name": "幽黯水晶",
+ "icon": "minecraft:echo_shard",
+ "category": "etbw2:relics",
+ "pages": [
+  {
+   "type": "text",
+   "text": "本作 KubeJS 自寫物品：etbw2:sculk_crystal（第四章「幽匿悄然蔓延」）。屬暗影系，同時是本作**唯一一個額外擴充的幽匿（sculk）系資源**——注意：它不屬於幽邃黑暗（Deeper and Darker）模組，而是本整合包自己加進流程的樞紐材料。\n產出：礦石 etbw2:sculk_crystal_ore 生成於幽冥維度的幽匿石層（替換 deeperdarker:sculk_stone_replaceables）。礦脈規模 4、空氣暴露丟棄率 0.16；placed feature 每區塊嘗試 16 次、高度 -38~156（梯形分佈，平臺 6）、稀有度過濾 1/2、in_square 展開。9 顆可合成幽黯水晶塊 etbw2:sculk_crystal_block。\n用途一 · 附魔：是高階附魔注入臺（enchantinginfuser:advanced_enchanting_infuser）的配方材料。用途二 · 裝備聯動：作為萊特蘭幽匿套（l2complements:sculkium 頭盔/胸甲/護腿/靴子/劍/斧）的核心材料，配合幽邃黑暗的監守者裝備與幽匿骨頭合成——這正是本作魔改幽匿套配方、讓幽邃黑暗裝備重新有用的關鍵。"
+  },
+  {
+   "type": "text",
+   "text": "用途三 · 儀式：是暗影能量場（召喚淵影·黯噬巨魔的步驟①道具）的配方材料之一。一塊水晶，把第四章的幽匿線、幽邃黑暗維度與終局儀式串在了一起。"
+  },
+  {
+   "type": "text",
+   "text": "此物之圖，須得所依之件方顯：etbw2:sculk_crystal（KubeJS 自作之物，須載整合包之腳本）。未得，則以此文代之。",
+   "item": "etbw2:sculk_crystal"
+  }
+ ]
+}

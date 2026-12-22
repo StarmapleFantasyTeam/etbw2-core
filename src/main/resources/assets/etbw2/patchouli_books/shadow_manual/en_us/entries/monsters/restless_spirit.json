@@ -1,0 +1,17 @@
+{
+  "name": "Restless Spirit",
+  "icon": "minecraft:soul_sand",
+  "category": "etbw2:monsters",
+  "pages": [
+    {
+      "type": "text",
+      "text": "A restless wraith from Born in Chaos that harries the living."
+    },
+    {
+      "type": "text",
+      "title": "Restless Spirit",
+      "text": "3D model preview requires the corresponding boss mod to be installed.",
+      "entity": "born_in_chaos_v1:restless_spirit"
+    }
+  ]
+}

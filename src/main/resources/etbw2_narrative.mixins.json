@@ -1,0 +1,32 @@
+{
+  "required": true,
+  "package": "sfmod.etbw2.narrative.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "minVersion": "0.8",
+  "refmap": "etbw2_narrative.refmap.json",
+  "mixins": [
+    "ServerPlayerSaveMixin",
+    "BossDialogEventHandlerMixin"
+  ],
+  "client": [
+    "SoundManagerMixin",
+    "GuiHudMixin",
+    "CameraMixin",
+    "HarbingerRenderMixin",
+    "HarbingerParticleMixin",
+    "ClientLevelAccessor",
+    "IrisCurrentDimensionMixin",
+    "LevelRendererPrewarmAccessor",
+    "ViewAreaPrewarmInvoker",
+    "IcMinecraftAccessor",
+    "IcGameRendererAccessor",
+    "IcCameraAccessor",
+    "IcGameRendererMixin",
+    "IcLevelRendererMixin"
+  ],
+  "server": [],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "plugin": "sfmod.etbw2.narrative.mixin.NarrativeMixinPlugin"
+}

@@ -1,0 +1,16 @@
+{
+ "name": "The Otherside",
+ "icon": "minecraft:sculk",
+ "category": "etbw2:deep_dark",
+ "pages": [
+  {
+   "type": "text",
+   "text": "The Deep Dark dimension of Deeper and Darker — not shadow's domain, but the stage of Chapter II and the only place the pack's Sculk Crystal grows."
+  },
+  {
+   "type": "text",
+   "text": "アイテムのプレビューは mod「深暗之息（Deeper and Darker）」導入時に表示されます：deeperdarker:heart_of_the_deep。未導入時はこのテキストで代用します。",
+   "item": "deeperdarker:heart_of_the_deep"
+  }
+ ]
+}

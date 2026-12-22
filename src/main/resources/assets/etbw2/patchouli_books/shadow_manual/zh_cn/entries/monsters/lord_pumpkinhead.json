@@ -1,0 +1,17 @@
+{
+  "name": "南瓜领主",
+  "icon": "minecraft:carved_pumpkin",
+  "category": "etbw2:monsters",
+  "pages": [
+    {
+      "type": "text",
+      "text": "『生于混沌』的BOSS，666点血、22点近战。可通过转化试剂右键恶魔南瓜召唤。\n技能：液体转化、瞬移、召唤无仇恨仆从、服用南瓜派回血，以及释放自爆南瓜头。"
+    },
+    {
+      "type": "text",
+      "title": "南瓜领主",
+      "text": "3D 模型预览需安装对应 BOSS 模组后才会显示。",
+      "entity": "born_in_chaos_v1:lord_pumpkinhead"
+    }
+  ]
+}

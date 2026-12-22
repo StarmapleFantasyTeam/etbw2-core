@@ -1,0 +1,17 @@
+{
+  "name": "鼠人",
+  "icon": "minecraft:rabbit_hide",
+  "category": "etbw2:monsters",
+  "pages": [
+    {
+      "type": "text",
+      "text": "騎士任務（Knight Quest）的怪物。22點血，攻擊3~5。\n一定血量以下會發射劇毒箭矢或釋放煙霧彈隱藏自己。獨有掉落：鼠人之眼，可合成裝備。"
+    },
+    {
+      "type": "text",
+      "title": "鼠人",
+      "text": "三維模型之預覽，須安置對應 BOSS 模組方得顯。",
+      "entity": "knightquest:ratman"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "血红骑士",
+  "icon": "minecraft:netherite_sword",
+  "category": "etbw2:shadow_kin",
+  "pages": [
+    {
+      "type": "text",
+      "text": "血色蔓延时被侵染的角色，最终阶段的引路人；非反派。etbw2 原创角色。\n被暗影改变但意志未改，把自身遭遇转化为给玩家的指引；plot6《血色蔓延》的作者。\n「如你所见，我在血色蔓延之际被彻底侵染」——他是受害者，说完遭遇后立刻开始指路。"
+    },
+    {
+      "type": "spotlight",
+      "item": "minecraft:netherite_sword",
+      "title": true
+    }
+  ]
+}

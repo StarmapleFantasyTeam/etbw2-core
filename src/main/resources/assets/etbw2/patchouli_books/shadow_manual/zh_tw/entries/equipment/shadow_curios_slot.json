@@ -1,0 +1,17 @@
+{
+ "name": "尋光勇士的護身符（飾品欄）",
+ "icon": "minecraft:amethyst_shard",
+ "category": "etbw2:equipment",
+ "pages": [
+  {
+   "type": "text",
+   "text": "來自本作飾品模組 etbw2-curios 1.1.4（依賴 Curios API）。它新增獨立飾品槽 curios:shadow_curios，顯示名「尋光勇士的護身符」：容量 1 格、排序 8、無裝飾槽。\n槽內可放兩件護符：暗影護身符 etbw2:shadow_amulet（主）、夢魘護身符 etbw2:nightmare_amulet（次，在 curios 標籤裡標為 required:false，僅在安裝「生於混沌」時註冊）。\n生效維度為暗影之地（shadowlands）與末地（the_end）。護符的等級、耐久與效果都寫在物品 NBT 上；耐久耗盡時所有能力失效，須靠暗影結晶在鐵砧修補。"
+  },
+  {
+   "type": "text",
+   "text": "物品預覽需安裝對應組件後才會顯示：etbw2:shadow_amulet（飾品聯動物品，需安裝 etbw2-curios 附屬模組）。未安裝時以此文字條目代替。",
+   "item": "etbw2:shadow_amulet"
+  }
+ ],
+ "flag": "mod:etbw2"
+}

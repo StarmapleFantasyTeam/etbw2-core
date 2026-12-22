@@ -1,0 +1,17 @@
+{
+  "name": "Eldknight",
+  "icon": "minecraft:emerald",
+  "category": "etbw2:monsters",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Summons three eldritch bombs whose blasts inflict poison."
+    },
+    {
+      "type": "text",
+      "title": "Eldknight",
+      "text": "3D モデルプレビューは対応する BOSS MOD の導入後に表示されます。",
+      "entity": "knightquest:eldknight"
+    }
+  ]
+}

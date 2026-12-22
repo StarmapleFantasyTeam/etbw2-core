@@ -1,0 +1,17 @@
+{
+  "name": "兇犬首領",
+  "icon": "minecraft:bone",
+  "category": "etbw2:monsters",
+  "pages": [
+    {
+      "type": "text",
+      "text": "『生於混沌』的兇犬群首領，統領一群兇犬圍獵玩家。"
+    },
+    {
+      "type": "text",
+      "title": "兇犬首領",
+      "text": "三維模型之預覽，須安置對應 BOSS 模組方得顯。",
+      "entity": "born_in_chaos_v1:dire_hound_leader"
+    }
+  ]
+}

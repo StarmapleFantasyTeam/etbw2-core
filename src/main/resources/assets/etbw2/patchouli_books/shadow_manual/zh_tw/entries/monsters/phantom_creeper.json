@@ -1,0 +1,17 @@
+{
+  "name": "幻影苦力怕",
+  "icon": "minecraft:phantom_membrane",
+  "category": "etbw2:monsters",
+  "pages": [
+    {
+      "type": "text",
+      "text": "來源生於混沌（Born in Chaos），實體 born_in_chaos:phantom_creeper。暗影投射出的苦力怕形象，不是實體生物。夜晚和末地自然生成。\n受擊時分裂成兩個（每隻僅限一次），分裂後生命值上限降低；引爆期間無任何提示。28血（×14）分裂前、20血分裂後。掉火藥、幻翼膜、苦力怕頭顱（分裂炸死分裂體時）。"
+    },
+    {
+      "type": "text",
+      "title": "幻影苦力怕",
+      "text": "3D 模型預覽需安裝對應 BOSS 模組後才會顯示。",
+      "entity": "born_in_chaos:phantom_creeper"
+    }
+  ]
+}

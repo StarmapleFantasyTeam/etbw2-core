@@ -1,0 +1,16 @@
+{
+ "name": "劇情卷軸（六章）",
+ "icon": "minecraft:written_book",
+ "category": "etbw2:relics",
+ "pages": [
+  {
+   "type": "text",
+   "text": "etbw2:plot1~plot6，六個不可堆疊的劇情觸發道具，對應本作六章：暗影啟示錄、古老的詛咒、幽黯侵腐、汙穢之源、虛空迴響、血色蔓延。\n作者各有其人：plot1 蜂后、plot2/plot3 暗影行者、plot4 先驅者、plot5 悼亡者、plot6 血紅騎士。它們串起的不是任務清單，而是「暗影態度光譜」上每個人站著的位置。\n終章成就文案：「這場暗影徹底褪去，光明重新照耀大地，世間再次充滿生機……」"
+  },
+  {
+   "type": "text",
+   "text": "此物之圖，須得所依之件方顯：etbw2:plot1（KubeJS 劇情卷軸，須載整合包之腳本）。未得，則以此文代之。",
+   "item": "etbw2:plot1"
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "The Harbinger・物語",
+  "icon": "minecraft:redstone",
+  "category": "etbw2:main_bosses",
+  "advancement": "etbw2:kill/harbinger",
+  "pages": [
+    {
+      "type": "text",
+      "text": "An artificial intelligence built by the Mourner, whose logic was rewritten but whose memories were kept."
+    }
+  ]
+}

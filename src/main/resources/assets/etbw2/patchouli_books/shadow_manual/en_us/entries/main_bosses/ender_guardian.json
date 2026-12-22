@@ -1,0 +1,17 @@
+{
+  "name": "Ender Guardian",
+  "icon": "minecraft:ender_eye",
+  "category": "etbw2:main_bosses",
+  "pages": [
+    {
+      "type": "text",
+      "text": "The eighth boss of the main challenge, from Cataclysm, the last bulwark of the End. Its backstory is collected in \"Ender Guardian - Story\" - unlocked after defeating it.\n\nThis page keeps combat mechanics and appearance info."
+    },
+    {
+      "type": "text",
+      "title": "Ender Guardian",
+      "text": "3D model preview requires the corresponding boss mod to be installed.",
+      "entity": "cataclysm:ender_guardian"
+    }
+  ]
+}

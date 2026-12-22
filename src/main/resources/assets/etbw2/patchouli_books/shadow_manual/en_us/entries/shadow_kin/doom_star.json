@@ -1,0 +1,17 @@
+{
+  "name": "Doom Star",
+  "icon": "minecraft:nether_star",
+  "category": "etbw2:shadow_kin",
+  "pages": [
+    {
+      "type": "text",
+      "text": "The 'calamity' face of shadow made manifest in Shadowlands."
+    },
+    {
+      "type": "text",
+      "title": "Doom Star",
+      "text": "3D model preview requires the corresponding boss mod to be installed.",
+      "entity": "shadowlands:doom_star"
+    }
+  ]
+}

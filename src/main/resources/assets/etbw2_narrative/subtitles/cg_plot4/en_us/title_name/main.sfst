@@ -1,0 +1,7 @@
+# plot4cg 先驱者濒死过场 · en_us · title_name/main.sfst
+# 每块第一行 = 字幕样式名（SFST typeOverride，需在 SubtitleTypeRegistry 已注册）
+# 第二行 = 时间轴（沿用 SRT 的 HH:MM:SS,mmm --> HH:MM:SS,mmm），其后为台词文本
+
+etbw2_narrative_title_name
+00:00:00,000 --> 00:00:03,000
+Source of Filth

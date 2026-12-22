@@ -1,0 +1,17 @@
+{
+  "name": "Ignis",
+  "icon": "minecraft:blaze_powder",
+  "category": "etbw2:main_bosses",
+  "pages": [
+    {
+      "type": "text",
+      "text": "The sixth boss of the main challenge, from Cataclysm, holding the Flame Arena. Its backstory is collected in \"Ignis - Story\" - unlocked after defeating it.\n\nThis page keeps its three-phase combat mechanics."
+    },
+    {
+      "type": "text",
+      "title": "Ignis",
+      "text": "3D model preview requires the corresponding boss mod to be installed.",
+      "entity": "cataclysm:ignis"
+    }
+  ]
+}

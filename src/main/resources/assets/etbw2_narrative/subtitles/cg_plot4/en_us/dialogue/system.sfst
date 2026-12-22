@@ -1,0 +1,17 @@
+# plot4cg 先驱者濒死过场 · en_us · dialogue/system.sfst
+# 每块第一行 = 字幕样式名（SFST typeOverride，需在 SubtitleTypeRegistry 已注册）
+# 第二行 = 时间轴（HH:MM:SS,mmm --> HH:MM:SS,mmm），其后为台词文本
+# system 行仅绑定先驱者第一人称幕布（FP 段显示）；口述句 5s/句
+# 本文件与同名 .srt / Plot4Lines.java 由 build_plot4.py 同源生成，请勿手工编辑
+
+etbw2_narrative_system_broken
+00:00:00,000 --> 00:00:03,000
+{mc:c}FATAL — LETHAL SIGNAL!
+
+etbw2_narrative_system_broken
+00:00:40,500 --> 00:00:43,500
+{#ecc720}[GEO] §kX§r0x… coordinates…lost… / Altar…of…Sum…mo…ning…
+
+etbw2_narrative_system_broken
+00:01:02,600 --> 00:01:05,600
+[CORE] …POWER…OFF

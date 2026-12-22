@@ -1,0 +1,17 @@
+{
+  "name": "Sculk Snapper",
+  "icon": "minecraft:bone",
+  "category": "etbw2:deep_dark",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Burrows to ambush from below; tameable with an enchanted netherite chestplate."
+    },
+    {
+      "type": "text",
+      "title": "Sculk Snapper",
+      "text": "3D model preview requires the corresponding boss mod to be installed.",
+      "entity": "deeperdarker:sculk_snapper"
+    }
+  ]
+}

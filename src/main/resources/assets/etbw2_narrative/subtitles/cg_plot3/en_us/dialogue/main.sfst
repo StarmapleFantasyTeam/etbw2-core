@@ -1,0 +1,70 @@
+# cg_plot3 / en_us / dialogue / main.sfst — 2.2.6 全量 SFST 转换（1:1 格式等价）
+# 每块第一行 = 字幕样式名（SFST typeOverride），第二行 = 时间轴，其后为台词正文
+# 与同名 .srt 的台词 / 时间轴完全一致；由 build_sfst_all.py 生成，请勿手工编辑
+etbw2_narrative_dialogue
+00:00:03,000 --> 00:00:08,373
+(The sculk deep beneath the earth is still spreading wildly...)
+
+etbw2_narrative_dialogue
+00:00:10,560 --> 00:00:16,620
+What you defeated was not the end. He — the Shadow Walker — entrusted the truth of the Deeper Dark caverns to me before his corruption.
+
+etbw2_narrative_dialogue
+00:00:16,620 --> 00:00:23,208
+He was once a guardian of the forest before the shadow blighted it; now only a faint, unyielding will remains.
+
+etbw2_narrative_dialogue
+00:00:26,033 --> 00:00:31,308
+Deep within certain caverns lies a pulsing vein of deep blue.
+
+etbw2_narrative_dialogue
+00:00:31,033 --> 00:00:36,670
+It is unnaturally quiet there — almost no one who walks in ever returns safely...
+
+etbw2_narrative_dialogue
+00:00:36,670 --> 00:00:43,380
+Only those who move silently, like thieves, have managed to survive —
+
+etbw2_narrative_dialogue
+00:00:44,207 --> 00:00:49,020
+Even the Shadow Walker himself dared not make a sound there.
+
+etbw2_narrative_dialogue
+00:00:49,020 --> 00:00:53,300
+That is why we call it — the Gloomy Cavern.
+
+etbw2_narrative_dialogue
+00:01:04,380 --> 00:01:12,067
+It is said that beneath some mountains once stood a very ancient underground city.
+
+etbw2_narrative_dialogue
+00:01:13,084 --> 00:01:20,206
+There, people also studied the astonishingly powerful hearing of those creatures.
+
+etbw2_narrative_dialogue
+00:01:22,407 --> 00:01:27,160
+But in time, everything there changed —
+
+etbw2_narrative_dialogue
+00:01:30,308 --> 00:01:38,140
+Gloomy moss swiftly blanketed the research station.
+
+etbw2_narrative_dialogue
+00:01:38,140 --> 00:01:42,660
+And the sculk creatures gradually invaded and seized that land.
+
+etbw2_narrative_dialogue
+00:01:44,830 --> 00:01:50,180
+Until it became the sight you see now...
+
+etbw2_narrative_dialogue
+00:02:01,160 --> 00:02:09,240
+And you must defeat the Warden to obtain the Heart of the Deep.
+
+etbw2_narrative_dialogue
+00:02:09,240 --> 00:02:16,180
+Then clear the moss coating the portal frame, and use the Heart of the Deep to activate the portal.
+
+etbw2_narrative_dialogue
+00:02:18,130 --> 00:02:23,808
+Destroy the Chaos Spawner hidden there, break the curse — and the sculk's spread can be stopped.

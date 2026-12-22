@@ -1,0 +1,17 @@
+{
+  "name": "Nightmare Stalker",
+  "icon": "minecraft:soul_sand",
+  "category": "etbw2:monsters",
+  "pages": [
+    {
+      "type": "text",
+      "text": "A nightmare given form from churning chaos — coalesces in low light, invisible above 69 HP, vanishes in sunlight."
+    },
+    {
+      "type": "text",
+      "title": "Nightmare Stalker",
+      "text": "3D モデルプレビューは対応する BOSS MOD の導入後に表示されます。",
+      "entity": "born_in_chaos_v1:nightmare_stalker"
+    }
+  ]
+}

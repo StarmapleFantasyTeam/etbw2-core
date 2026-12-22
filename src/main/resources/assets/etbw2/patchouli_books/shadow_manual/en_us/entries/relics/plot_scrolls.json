@@ -1,0 +1,16 @@
+{
+ "name": "Story Scrolls (I-VI)",
+ "icon": "minecraft:written_book",
+ "category": "etbw2:relics",
+ "pages": [
+  {
+   "type": "text",
+   "text": "Six unstackable plot triggers, each authored by a different figure on shadow's attitude spectrum."
+  },
+  {
+   "type": "text",
+   "text": "Item preview requires the related component: etbw2:plot1 (KubeJS story scroll, requires modpack scripts). This text page is shown instead.",
+   "item": "etbw2:plot1"
+  }
+ ]
+}

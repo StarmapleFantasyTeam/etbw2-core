@@ -1,0 +1,17 @@
+{
+  "name": "暗影行者（Shadow Walker）",
+  "icon": "minecraft:ender_pearl",
+  "category": "etbw2:shadow_kin",
+  "pages": [
+    {
+      "type": "text",
+      "text": "暗影之地的守衛者/嚮導，實體 shadowlands:shadow_walker。自願走進暗影森林——不是被迫、不是被侵蝕，是主動選擇。\n意識未被腐蝕，外貌變為暗影系，卻仍願幫助尋光勇士。證明「暗影不等於邪惡」，是暗影系中唯一真正「自由的暗影生物」。\n《幽黯侵腐》（plot3）由他本人寫就，寫好後交同僚咒翼靈骸保管；靈骸被侵蝕，卷軸沉入寒苦監牢，直到玩家擊敗靈骸才取回。設定上非反派、不主動攻擊玩家，是 plot2/plot3 的敘述者。"
+    },
+    {
+      "type": "text",
+      "title": "暗影行者（Shadow Walker）",
+      "text": "三維模型之預覽，須安置對應 BOSS 模組方得顯。",
+      "entity": "shadowlands:shadow_walker"
+    }
+  ]
+}

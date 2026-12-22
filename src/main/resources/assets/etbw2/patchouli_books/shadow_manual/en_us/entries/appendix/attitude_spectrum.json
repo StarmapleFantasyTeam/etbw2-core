@@ -1,0 +1,16 @@
+{
+  "name": "The Attitude Spectrum",
+  "icon": "minecraft:purple_dye",
+  "category": "etbw2:appendix",
+  "pages": [
+    {
+      "type": "text",
+      "text": "From wholly consumed to wholly untouched — where each character stands on shadow's spectrum."
+    },
+    {
+      "type": "spotlight",
+      "item": "minecraft:purple_dye",
+      "title": true
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+# cg_redknight / en_us / dialogue / main.sfst — 2.2.6 全量 SFST 转换（1:1 格式等价）
+# 每块第一行 = 字幕样式名（SFST typeOverride），第二行 = 时间轴，其后为台词正文
+# 与同名 .srt 的台词 / 时间轴完全一致；由 build_sfst_all.py 生成，请勿手工编辑
+etbw2_narrative_dialogue
+00:00:06,500 --> 00:00:09,000
+§7§o…How long have I slept?
+
+etbw2_narrative_dialogue
+00:00:09,000 --> 00:00:11,500
+§7§oThis armor… why does it smell so of rust.
+
+etbw2_narrative_dialogue
+00:00:16,000 --> 00:00:19,500
+§7§oNo. It borrowed this body of mine and shaped a shell.
+
+etbw2_narrative_dialogue
+00:00:19,500 --> 00:00:22,500
+§7§oFlesh, my memories, a voice to speak with… and no one inside.
+
+etbw2_narrative_dialogue
+00:00:23,500 --> 00:00:27,000
+§7§oI walked into the shadow myself. But it never changed me — I was only pressed down beneath it.
+
+etbw2_narrative_dialogue
+00:00:27,000 --> 00:00:30,000
+§7§oUnder this altar, all that time. Until that shell broke, I… woke.
+
+etbw2_narrative_dialogue
+00:00:30,500 --> 00:00:34,000
+§7§oYou still have to go on. Best the Ascendant Star, and a Shadow Energy Field will fall.
+
+etbw2_narrative_dialogue
+00:00:34,000 --> 00:00:37,000
+§7§oBring it to the Abyssal Altar… once there is enough energy, the one behind the gate will wake.
+
+etbw2_narrative_dialogue
+00:00:37,500 --> 00:00:40,000
+§7§oAbyssal Shadow Troll. It cannot be killed — only, after the battle, cleansed away.
+
+etbw2_narrative_dialogue
+00:00:40,000 --> 00:00:43,000
+§7§oI remember… that dim violet light in its chest cannot be hidden. Do not stray far from the altar.
+
+etbw2_narrative_dialogue
+00:00:43,000 --> 00:00:47,000
+§7§o…I have slept too long. Go deeper into the woods; the blood-red roots are still below. This book — I did not write it. It wrote with my hand. Take it.
+

@@ -1,0 +1,16 @@
+{
+ "name": "暗影儀式法杖",
+ "icon": "minecraft:blaze_rod",
+ "category": "etbw2:equipment",
+ "pages": [
+  {
+   "type": "text",
+   "text": "etbw2:shadow_staff，效果聚晶的載體。左手持聚晶右鍵裝入（舊聚晶會返還），Shift + 右鍵切換「暗影過載」強化形態。\ntooltip 會顯示當前狀態（普通 / 暗影過載）與已裝入的聚晶；未裝聚晶時右鍵無效，且需手持本法杖才能使用聚晶。聚晶亦可放入 Goety 法杖的聚晶槽位使用。\n過載形態統一強化各聚晶：更長持續、更大範圍、更高傷害或更多僕從，但靈魂消耗同步上升。"
+  },
+  {
+   "type": "text",
+   "text": "物品預覽需安裝對應組件後才會顯示：etbw2:shadow_staff（Goety 聯動物品，需安裝 Goety 後註冊）。未安裝時以此文字條目代替。",
+   "item": "etbw2:shadow_staff"
+  }
+ ]
+}

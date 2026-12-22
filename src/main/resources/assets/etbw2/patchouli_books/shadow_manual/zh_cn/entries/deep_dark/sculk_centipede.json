@@ -1,0 +1,17 @@
+{
+  "name": "幽匿蜈蚣",
+  "icon": "minecraft:bone",
+  "category": "etbw2:deep_dark",
+  "pages": [
+    {
+      "type": "text",
+      "text": "幽邃黑暗的幽匿生物，实体 deeperdarker:sculk_centipede。栖息于幽冥的幽匿石层，与幽匿水蛭同属幽邃生态的底层群体。\n和其余幽匿生物一样，它不是暗影侵蚀的产物，而是幽冥维度原生生命——靠振动与幽匿信号感知，在主线第二章「幽匿篇章」的探索途中成群出现。"
+    },
+    {
+      "type": "text",
+      "title": "幽匿蜈蚣",
+      "text": "3D 模型预览需安装对应 BOSS 模组后才会显示。",
+      "entity": "deeperdarker:sculk_centipede"
+    }
+  ]
+}

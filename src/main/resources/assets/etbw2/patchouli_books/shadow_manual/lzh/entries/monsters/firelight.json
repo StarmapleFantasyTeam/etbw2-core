@@ -1,0 +1,17 @@
+{
+  "name": "焰芒蟲",
+  "icon": "minecraft:blaze_powder",
+  "category": "etbw2:monsters",
+  "pages": [
+    {
+      "type": "text",
+      "text": "『生於混沌』的怪物，15點體力。被攻擊後有短暫火焰效果，死亡位置生成一格火焰。"
+    },
+    {
+      "type": "text",
+      "title": "焰芒蟲",
+      "text": "三維模型之預覽，須安置對應 BOSS 模組方得顯。",
+      "entity": "born_in_chaos_v1:firelight"
+    }
+  ]
+}

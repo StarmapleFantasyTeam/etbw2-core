@@ -1,0 +1,17 @@
+{
+  "name": "埃尔德骑士",
+  "icon": "minecraft:emerald",
+  "category": "etbw2:monsters",
+  "pages": [
+    {
+      "type": "text",
+      "text": "骑士任务的怪物，90点血、12点攻击。会召唤3个埃尔德炸弹，爆炸带剧毒效果。"
+    },
+    {
+      "type": "text",
+      "title": "埃尔德骑士",
+      "text": "3D 模型预览需安装对应 BOSS 模组后才会显示。",
+      "entity": "knightquest:eldknight"
+    }
+  ]
+}

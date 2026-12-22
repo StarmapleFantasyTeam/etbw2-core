@@ -1,0 +1,17 @@
+{
+  "name": "Lifestealer",
+  "icon": "minecraft:wither_skeleton_skull",
+  "category": "etbw2:monsters",
+  "pages": [
+    {
+      "type": "text",
+      "text": "A concept-born of chaos itself — not shadow's creature, but what 'stolen life' looks like given form."
+    },
+    {
+      "type": "text",
+      "title": "Lifestealer",
+      "text": "3D model preview requires the corresponding boss mod to be installed.",
+      "entity": "born_in_chaos_v1:lifestealer_trueform"
+    }
+  ]
+}

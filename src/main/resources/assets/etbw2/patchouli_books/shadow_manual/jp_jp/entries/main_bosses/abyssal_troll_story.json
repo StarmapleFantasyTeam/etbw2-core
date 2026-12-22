@@ -1,0 +1,12 @@
+{
+  "name": "Abyssal Shadow Troll・物語",
+  "icon": "minecraft:obsidian",
+  "category": "etbw2:main_bosses",
+  "advancement": "etbw2:kill/abyssal_troll",
+  "pages": [
+    {
+      "type": "text",
+      "text": "最終BOSS（挑戦順序第九位）、コアmod etbw2 の自作エンティティ。その素性と結末は《Abyssal Shadow Troll・物語》に収録——撃破後に閲覧解除。\n\nこのページはスキル機構と戦闘データを残す。"
+    }
+  ]
+}

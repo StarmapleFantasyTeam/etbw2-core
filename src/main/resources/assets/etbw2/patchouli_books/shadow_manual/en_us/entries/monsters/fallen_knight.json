@@ -1,0 +1,17 @@
+{
+  "name": "Fallen Knight",
+  "icon": "minecraft:iron_sword",
+  "category": "etbw2:monsters",
+  "pages": [
+    {
+      "type": "text",
+      "text": "A corrupted knight of the Knight Quest, around 35 HP."
+    },
+    {
+      "type": "text",
+      "title": "Fallen Knight",
+      "text": "3D model preview requires the corresponding boss mod to be installed.",
+      "entity": "knightquest:fallen_knight"
+    }
+  ]
+}

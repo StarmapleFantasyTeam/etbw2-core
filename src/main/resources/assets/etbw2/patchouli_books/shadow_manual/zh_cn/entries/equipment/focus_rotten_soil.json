@@ -1,0 +1,16 @@
+{
+ "name": "墟壤聚晶 · 腐墟践踏",
+ "icon": "minecraft:mycelium",
+ "category": "etbw2:equipment",
+ "pages": [
+  {
+   "type": "text",
+   "text": "etbw2:focus_rotten_soil。基础形态：沿移动轨迹生成污染路径；过载形态：移除轨迹，改为脚下或准星处定点爆发，瞬间生成污染区。\n对应渊影·黯噬巨魔大招「腐墟践踏」——踏入污染区每秒承受暗影伤害。"
+  },
+  {
+   "type": "text",
+   "text": "物品预览需安装对应组件后才会显示：etbw2:focus_rotten_soil（Goety 联动物品，需安装 Goety 后注册）。未安装时以此文字条目代替。",
+   "item": "etbw2:focus_rotten_soil"
+  }
+ ]
+}

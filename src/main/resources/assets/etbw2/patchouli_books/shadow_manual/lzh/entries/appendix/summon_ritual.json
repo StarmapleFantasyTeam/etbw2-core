@@ -1,0 +1,20 @@
+{
+  "name": "召喚儀式",
+  "icon": "minecraft:ender_eye",
+  "category": "etbw2:appendix",
+  "pages": [
+    {
+      "type": "text",
+      "text": "淵影·黯噬巨魔不能憑空召喚，須在暗影競技場的淵影祭壇完成兩步式儀式（核心模組 etbw2 2.1.0 實際流程）：\n① 右鍵未啟用祭壇 + 暗影能量場 → 消耗道具，祭壇永久啟用（「暗影能量場已注入，淵影祭壇被永久喚醒！」），淵影之星共鳴啟動；\n② 右鍵已啟用祭壇 + 淵影之星 → 校驗 5 格內（container_max_range 預設 5）暗影儲存器中的淵影魔能核心能量 → 5 秒演出（空間扭曲 + 專屬 BGM）→ 降臨爆炸 → 生成 BOSS（演出期間無敵）。"
+    },
+    {
+      "type": "text",
+      "text": "儀式消耗：舉行一次消耗 500 點靈魂（soul_cost）；淵影魔能核心容量 100、每次儀式消耗 100（max_capacity / ritual_cost）；供能容器最遠可配到 64 格。\n前置：存檔內任意玩家曾擊敗 shadow_boss 標籤內全部生物（進度寫入 etbw2_boss_progress）即可召喚。失敗逐項提示：錯誤維度、無儲存器、無魔能核心、能量不足、淵影之星儲能不足；挑戰結束後「淵影之星已返還，可再次於祭壇啟用挑戰」。"
+    },
+    {
+      "type": "spotlight",
+      "item": "minecraft:ender_eye",
+      "title": true
+    }
+  ]
+}

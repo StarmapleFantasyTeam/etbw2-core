@@ -1,0 +1,16 @@
+{
+ "name": "Light Crystal",
+ "icon": "minecraft:sea_lantern",
+ "category": "etbw2:relics",
+ "pages": [
+  {
+   "type": "text",
+   "text": "A story-only prop, yet lore-wise the very source of shadow: unstable light casts warped shades that fell into the Void."
+  },
+  {
+   "type": "text",
+   "text": "Item preview requires the related component: etbw2:light_crystal (KubeJS story item, requires modpack scripts). This text page is shown instead.",
+   "item": "etbw2:light_crystal"
+  }
+ ]
+}

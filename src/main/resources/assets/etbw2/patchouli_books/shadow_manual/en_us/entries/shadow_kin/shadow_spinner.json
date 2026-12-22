@@ -1,0 +1,17 @@
+{
+  "name": "Shadow Spinner",
+  "icon": "minecraft:string",
+  "category": "etbw2:shadow_kin",
+  "pages": [
+    {
+      "type": "text",
+      "text": "The 'spreading' face of shadow, weaving corruption across the world."
+    },
+    {
+      "type": "text",
+      "title": "Shadow Spinner",
+      "text": "3D model preview requires the corresponding boss mod to be installed.",
+      "entity": "shadowlands:shadow"
+    }
+  ]
+}

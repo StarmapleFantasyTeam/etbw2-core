@@ -1,0 +1,17 @@
+{
+  "name": "The Stalker",
+  "icon": "minecraft:ender_pearl",
+  "category": "etbw2:deep_dark",
+  "pages": [
+    {
+      "type": "text",
+      "text": "A 200-HP stalker with knockback resistance and a boss bar; summons sculk leeches."
+    },
+    {
+      "type": "text",
+      "title": "The Stalker",
+      "text": "3D model preview requires the corresponding boss mod to be installed.",
+      "entity": "deeperdarker:stalker"
+    }
+  ]
+}

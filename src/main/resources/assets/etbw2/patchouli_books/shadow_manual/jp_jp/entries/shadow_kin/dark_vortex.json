@@ -1,0 +1,16 @@
+{
+  "name": "Dark Vortex",
+  "icon": "minecraft:obsidian",
+  "category": "etbw2:shadow_kin",
+  "pages": [
+    {
+      "type": "text",
+      "text": "The 'devouring' face of shadow — dissipates to smoke under direct sunlight."
+    },
+    {
+      "type": "spotlight",
+      "item": "minecraft:obsidian",
+      "title": true
+    }
+  ]
+}

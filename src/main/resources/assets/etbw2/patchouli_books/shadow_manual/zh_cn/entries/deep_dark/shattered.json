@@ -1,0 +1,17 @@
+{
+  "name": "碎裂者",
+  "icon": "minecraft:sculk",
+  "category": "etbw2:deep_dark",
+  "pages": [
+    {
+      "type": "text",
+      "text": "幽邃黑暗的怪物，实体 deeperdarker:shattered，少量生成于回响森林群系。和监守者一样无视力，靠振动感知。\n死亡掉灵魂粉尘，可将隐身药水酿成隐匿药水。攻击力6。"
+    },
+    {
+      "type": "text",
+      "title": "碎裂者",
+      "text": "3D 模型预览需安装对应 BOSS 模组后才会显示。",
+      "entity": "deeperdarker:shattered"
+    }
+  ]
+}

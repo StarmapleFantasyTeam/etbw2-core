@@ -1,0 +1,12 @@
+{
+  "name": "淵影·黯噬巨魔·事紀",
+  "icon": "minecraft:obsidian",
+  "category": "etbw2:main_bosses",
+  "advancement": "etbw2:kill/abyssal_troll",
+  "pages": [
+    {
+      "type": "text",
+      "text": "終末之獸也（征伐之序第九）。其身世終局之章，錄於《淵影·黯噬巨魔·事紀》——既誅，方得啟覽。此頁惟存戰法兵數之要。"
+    }
+  ]
+}

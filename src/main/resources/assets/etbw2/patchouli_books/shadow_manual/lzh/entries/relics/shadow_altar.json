@@ -1,0 +1,16 @@
+{
+  "name": "淵影祭壇",
+  "icon": "minecraft:crying_obsidian",
+  "category": "etbw2:relics",
+  "pages": [
+    {
+      "type": "text",
+      "text": "etbw2:shadow_altar，暗影競技場的核心方塊。淵影·黯噬巨魔不能憑空召喚，須在此完成兩步式儀式。\n① 右鍵未啟用祭壇 + 暗影能量場 → 消耗道具，祭壇永久啟用，淵影之星共鳴啟動；② 右鍵已啟用祭壇 + 淵影之星，並讓 5 格內的暗影儲存器提供足量魔能 → 校驗透過 → 5秒演出（空間扭曲 + 專屬BGM）→ 降臨爆炸 → 生成BOSS（演出期間無敵）。\n在錯誤維度使用淵影之星會提示「在這個維度毫無反應……需要暗影森林之力」。"
+    },
+    {
+      "type": "spotlight",
+      "item": "etbw2:shadow_altar",
+      "title": true
+    }
+  ]
+}

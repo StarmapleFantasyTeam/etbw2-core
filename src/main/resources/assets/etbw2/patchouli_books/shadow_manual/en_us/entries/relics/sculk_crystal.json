@@ -1,0 +1,16 @@
+{
+ "name": "Sculk Crystal",
+ "icon": "minecraft:echo_shard",
+ "category": "etbw2:relics",
+ "pages": [
+  {
+   "type": "text",
+   "text": "The pack's only added sculk resource (KubeJS, Shadow-aligned): mined in the Otherside, it fuels the enchanting infuser, the sculkium armor and the summoning rite."
+  },
+  {
+   "type": "text",
+   "text": "Item preview requires the related component: etbw2:sculk_crystal (KubeJS custom item, requires modpack scripts). This text page is shown instead.",
+   "item": "etbw2:sculk_crystal"
+  }
+ ]
+}

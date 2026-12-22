@@ -1,0 +1,17 @@
+{
+  "name": "Ascendant Star",
+  "icon": "minecraft:glowstone_dust",
+  "category": "etbw2:shadow_kin",
+  "pages": [
+    {
+      "type": "text",
+      "text": "The 'ascension' face of shadow, with phase changes."
+    },
+    {
+      "type": "text",
+      "title": "Ascendant Star",
+      "text": "3D モデルプレビューは対応する BOSS MOD の導入後に表示されます。",
+      "entity": "shadowlands:ascendant_star_stage_2"
+    }
+  ]
+}

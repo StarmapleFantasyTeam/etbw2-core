@@ -1,0 +1,17 @@
+{
+  "name": "Ignis",
+  "icon": "minecraft:blaze_powder",
+  "category": "etbw2:main_bosses",
+  "pages": [
+    {
+      "type": "text",
+      "text": "挑戦順序第六位のBOSS、出典：Cataclysm、炎の闘技場に座す。その素性は《Ignis・物語》に収録——撃破後に閲覧解除。\n\nこのページは三相の戦闘機構を残す。"
+    },
+    {
+      "type": "text",
+      "title": "Ignis",
+      "text": "3D モデルプレビューは対応する BOSS MOD の導入後に表示されます。",
+      "entity": "cataclysm:ignis"
+    }
+  ]
+}

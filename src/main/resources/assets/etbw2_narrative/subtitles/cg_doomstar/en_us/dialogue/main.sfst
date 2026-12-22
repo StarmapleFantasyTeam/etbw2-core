@@ -1,0 +1,15 @@
+# cg_doomstar / en_us / dialogue / main.sfst — 2.2.6 全量 SFST 转换（1:1 格式等价）
+# 每块第一行 = 字幕样式名（SFST typeOverride），第二行 = 时间轴，其后为台词正文
+# 与同名 .srt 的台词 / 时间轴完全一致；由 build_sfst_all.py 生成，请勿手工编辑
+etbw2_narrative_dialogue_player
+00:00:00,500 --> 00:00:07,500
+The Shadow Star is mine—but waking the Abyssal Shadow Troll isn't as easy as I imagined—
+
+etbw2_narrative_dialogue_player
+00:00:08,500 --> 00:00:13,500
+It doesn't seem to hold any energy to wake the Abyssal Shadow Troll.
+
+etbw2_narrative_dialogue_player
+00:00:16,500 --> 00:00:22,500
+Forget it... let me explore a bit more, and see if there's any other guidance...
+

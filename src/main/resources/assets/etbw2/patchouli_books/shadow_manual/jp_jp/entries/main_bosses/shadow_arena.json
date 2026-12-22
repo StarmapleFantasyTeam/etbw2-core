@@ -1,0 +1,16 @@
+{
+  "name": "Shadow Arena",
+  "icon": "minecraft:crying_obsidian",
+  "category": "etbw2:main_bosses",
+  "pages": [
+    {
+      "type": "text",
+      "text": "The pack's self-made 99x99 structure that hosts the final summoning rite and the boss fight."
+    },
+    {
+      "type": "spotlight",
+      "item": "etbw2:shadow_altar",
+      "title": true
+    }
+  ]
+}

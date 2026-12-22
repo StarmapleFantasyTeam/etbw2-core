@@ -1,0 +1,17 @@
+{
+  "name": "Ancient Remnant",
+  "icon": "minecraft:bone",
+  "category": "etbw2:main_bosses",
+  "pages": [
+    {
+      "type": "text",
+      "text": "挑戦順序第一位のBOSS、出典：Cataclysm。その素性は《Ancient Remnant・物語》に収録——撃破後に閲覧解除。\n\nこのページは戦闘機構と外観情報を残す。"
+    },
+    {
+      "type": "text",
+      "title": "Ancient Remnant",
+      "text": "3D モデルプレビューは対応する BOSS MOD の導入後に表示されます。",
+      "entity": "cataclysm:ancient_remnant"
+    }
+  ]
+}

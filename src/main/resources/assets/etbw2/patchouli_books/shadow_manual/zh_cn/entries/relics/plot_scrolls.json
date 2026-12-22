@@ -1,0 +1,16 @@
+{
+ "name": "剧情卷轴（六章）",
+ "icon": "minecraft:written_book",
+ "category": "etbw2:relics",
+ "pages": [
+  {
+   "type": "text",
+   "text": "etbw2:plot1~plot6，六个不可堆叠的剧情触发道具，对应本作六章：暗影启示录、古老的诅咒、幽黯侵腐、污秽之源、虚空回响、血色蔓延。\n作者各有其人：plot1 蜂后、plot2/plot3 暗影行者、plot4 先驱者、plot5 悼亡者、plot6 血红骑士。它们串起的不是任务清单，而是「暗影态度光谱」上每个人站着的位置。\n终章成就文案：「这场暗影彻底褪去，光明重新照耀大地，世间再次充满生机……」"
+  },
+  {
+   "type": "text",
+   "text": "物品预览需安装对应组件后才会显示：etbw2:plot1（KubeJS 剧情卷轴，需整合包脚本加载）。未安装时以此文字条目代替。",
+   "item": "etbw2:plot1"
+  }
+ ]
+}

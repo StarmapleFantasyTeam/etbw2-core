@@ -1,0 +1,17 @@
+{
+  "name": "夢魘循蹤獸",
+  "icon": "minecraft:soul_sand",
+  "category": "etbw2:monsters",
+  "pages": [
+    {
+      "type": "text",
+      "text": "來源生於混沌（Born in Chaos），實體 born_in_chaos_v1:nightmare_stalker。追獵型環境威脅，混沌煙霧凝成的噩夢具象。第三夜起伴隨警告「你覺得有什麼東西在追殺你」重新整理，生成於光照≤8處。\n沒有血肉，追獵的是光暗交界處的波動；怕光，陽光直射時化為煙塵散去——不是被打死，是這個世界的光讓它無法繼續「呈現」。這正是本作「驅散而非殺死」邏輯最直觀的一課。\n機制：70血，≥69隱身只露雙眼；免疫遠端（只能近身）；沉重鎖鏈腳步聲是判斷方位的依據；腳下生成暗冰水面行走；模型雖大卻可進兩格高通道。佩戴夢魘護身符（etbw2-curios）可免疫其攻擊附帶的「恐懼凝視 / 魔力耗盡」。"
+    },
+    {
+      "type": "text",
+      "title": "夢魘循蹤獸",
+      "text": "3D 模型預覽需安裝對應 BOSS 模組後才會顯示。",
+      "entity": "born_in_chaos_v1:nightmare_stalker"
+    }
+  ]
+}

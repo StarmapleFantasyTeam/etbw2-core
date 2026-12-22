@@ -1,0 +1,12 @@
+{
+  "name": "The Mourner・物語",
+  "icon": "minecraft:wither_rose",
+  "category": "etbw2:main_bosses",
+  "advancement": "etbw2:kill/mourner",
+  "pages": [
+    {
+      "type": "text",
+      "text": "A former engineer, the Harbinger's creator — a soul devoured then reassembled into a revenant."
+    }
+  ]
+}

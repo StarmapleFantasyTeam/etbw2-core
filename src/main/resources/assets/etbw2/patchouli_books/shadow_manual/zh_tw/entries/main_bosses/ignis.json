@@ -1,0 +1,17 @@
+{
+  "name": "焰魔（Ignis）",
+  "icon": "minecraft:blaze_powder",
+  "category": "etbw2:main_bosses",
+  "pages": [
+    {
+      "type": "text",
+      "text": "挑戰順序第六位BOSS，來源災變（Cataclysm），坐鎮烈焰競技場。其身世故事已收錄至《焰魔（Ignis）·故事檔案》——擊敗後解鎖查閱。\n\n本頁保留三階段戰鬥機制。"
+    },
+    {
+      "type": "text",
+      "title": "焰魔（Ignis）",
+      "text": "3D 模型預覽需安裝對應 BOSS 模組後才會顯示。",
+      "entity": "cataclysm:ignis"
+    }
+  ]
+}

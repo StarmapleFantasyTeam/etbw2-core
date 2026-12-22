@@ -1,0 +1,12 @@
+{
+  "name": "远古遗魂·故事档案",
+  "icon": "minecraft:bone",
+  "category": "etbw2:main_bosses",
+  "advancement": "etbw2:kill/ancient_remnant",
+  "pages": [
+    {
+      "type": "text",
+      "text": "挑战顺序第一位BOSS，来源灾变（Cataclysm）。曾是沙漠文明的记录者与守护者。\n暗影篡改了它的记忆，把「守护」的指令改写成了「清除」。台词体现记忆与指令的冲突——它记得和平，系统却命令它焚毁和平。\n死亡遗言「愿新纪元……无需清除」暗示其原始指令仍深处未灭。"
+    }
+  ]
+}

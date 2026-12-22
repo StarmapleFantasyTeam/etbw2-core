@@ -1,0 +1,16 @@
+{
+  "name": "暗影漩渦",
+  "icon": "minecraft:obsidian",
+  "category": "etbw2:shadow_kin",
+  "pages": [
+    {
+      "type": "text",
+      "text": "來源生於混沌（Born in Chaos）。暗影的「吞噬面」具象化，非生命體。\n只在暗處出現，被陽光直射便化作黑煙消散，不掉落任何物品。與淵影系的區別在於層級：淵影是暗影凝聚出的意志，暗影漩渦只是暗影「吞噬」這一動作臨時凝出的形狀。"
+    },
+    {
+      "type": "spotlight",
+      "item": "minecraft:obsidian",
+      "title": true
+    }
+  ]
+}

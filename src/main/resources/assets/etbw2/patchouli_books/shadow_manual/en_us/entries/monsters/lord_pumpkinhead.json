@@ -1,0 +1,17 @@
+{
+  "name": "Lord Pumpkinhead",
+  "icon": "minecraft:carved_pumpkin",
+  "category": "etbw2:monsters",
+  "pages": [
+    {
+      "type": "text",
+      "text": "A 666-HP boss that teleports, summons pumpkin servants, and launches exploding pumpkin heads."
+    },
+    {
+      "type": "text",
+      "title": "Lord Pumpkinhead",
+      "text": "3D model preview requires the corresponding boss mod to be installed.",
+      "entity": "born_in_chaos_v1:lord_pumpkinhead"
+    }
+  ]
+}

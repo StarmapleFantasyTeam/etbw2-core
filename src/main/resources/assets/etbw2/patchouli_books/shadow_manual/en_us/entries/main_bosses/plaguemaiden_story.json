@@ -1,0 +1,12 @@
+{
+  "name": "Plaguemaiden - Story",
+  "icon": "minecraft:fermented_spider_eye",
+  "category": "etbw2:main_bosses",
+  "advancement": "etbw2:kill/plaguemaiden",
+  "pages": [
+    {
+      "type": "text",
+      "text": "A fallen healer of Shadowlands who turned from healing all to silencing all."
+    }
+  ]
+}

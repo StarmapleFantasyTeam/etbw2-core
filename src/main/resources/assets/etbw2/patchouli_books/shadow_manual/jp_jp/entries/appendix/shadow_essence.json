@@ -1,0 +1,16 @@
+{
+  "name": "The Nature of Shadow",
+  "icon": "minecraft:ink_sac",
+  "category": "etbw2:appendix",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Shadow is the sealed wound of a broken world — not evil, but repressed ancient power."
+    },
+    {
+      "type": "spotlight",
+      "item": "minecraft:ink_sac",
+      "title": true
+    }
+  ]
+}

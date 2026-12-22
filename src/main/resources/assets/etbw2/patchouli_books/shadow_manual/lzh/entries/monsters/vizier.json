@@ -1,0 +1,17 @@
+{
+  "name": "災厄宰相",
+  "icon": "minecraft:netherite_scrap",
+  "category": "etbw2:monsters",
+  "pages": [
+    {
+      "type": "text",
+      "text": "詭厄（Goety）的BOSS，300點血、11點近戰。林地府邸用黑暗卷軸召喚，掉靈魂紅寶石。\n受擊即召喚怒鬼（無冷卻），半血召喚尖牙/飛劍，少於2怒鬼時施展尖刺，半血下召喚宰相之影。\n配置 vizierMinion=true 可將怒鬼全替換為惱鬼。"
+    },
+    {
+      "type": "text",
+      "title": "災厄宰相",
+      "text": "三維模型之預覽，須安置對應 BOSS 模組方得顯。",
+      "entity": "goety:vizier"
+    }
+  ]
+}

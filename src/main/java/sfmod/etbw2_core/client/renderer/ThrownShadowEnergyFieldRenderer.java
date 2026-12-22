@@ -17,7 +17,7 @@ import sfmod.etbw2_core.init.ModItems;
  */
 public class ThrownShadowEnergyFieldRenderer extends EntityRenderer<ThrownShadowEnergyField> {
 
-    private static final ResourceLocation TEXTURE = ShadowLoom.loc("textures/item/shadow_force_field.png");
+    private static final ResourceLocation TEXTURE = ShadowLoom.loc("textures/item/shadow_energy_field.png");
 
     public ThrownShadowEnergyFieldRenderer(EntityRendererProvider.Context ctx) {
         super(ctx);
@@ -33,7 +33,7 @@ public class ThrownShadowEnergyFieldRenderer extends EntityRenderer<ThrownShadow
         float rotation = (entity.tickCount + partialTick) * 20f;
         poseStack.mulPose(com.mojang.math.Axis.YP.rotationDegrees(rotation));
         Minecraft.getInstance().getItemRenderer().renderStatic(
-                ModItems.SHADOW_FORCE_FIELD.get().getDefaultInstance(),
+                ModItems.SHADOW_ENERGY_FIELD.get().getDefaultInstance(),
                 ItemDisplayContext.GROUND,
                 packedLight, OverlayTexture.NO_OVERLAY,
                 poseStack, buffer, entity.level(), 0);

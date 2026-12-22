@@ -1,0 +1,16 @@
+{
+  "name": "暗影精华",
+  "icon": "minecraft:ink_sac",
+  "category": "etbw2:relics",
+  "pages": [
+    {
+      "type": "text",
+      "text": "etbw2:shadow_essence（第三章「寻找黑暗之源」）。暗影系最基础的材料，由暗影能量凝出的可握持形态。\n用途：合成暗影甲壳（配紫水晶蟹壳 + 强化暗影金属）、暗影棒（配木棍）、暗影能量场，并在铁砧上升级暗影护身符（最高 5 级，基础 5 级经验、每升一级递增 3 级）。\n设定上「暗影的本质」见「设定附录」分类的同名条目——它是「被封印的创伤」，不是恶；这层理解决定了为什么本作的解法是净化而非屠杀。"
+    },
+    {
+      "type": "spotlight",
+      "item": "etbw2:shadow_essence",
+      "title": true
+    }
+  ]
+}
